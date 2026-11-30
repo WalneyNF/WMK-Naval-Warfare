@@ -54,3 +54,8 @@ Copyright © 2026 Walney Moreira Klein.
 
 Projeto independente. Marcas de terceiros pertencem aos respectivos titulares. Nenhum recurso proprietário do jogo de referência deve ser redistribuído.
 
+
+## Pesquisa comparativa
+- [Centro de pesquisa: WOWS e War Thunder Naval](docs/pesquisa/README.md)
+- [Matriz de requisitos](docs/pesquisa/MATRIZ.md)
+- [Direção visual](docs/pesquisa/OCEANO-3D.md)
