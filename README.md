@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/branding/logo.svg" alt="WMK Naval Warfare" width="900"></p>
+
 # WMK Naval Warfare
 
 > Domine os oceanos. Construa sua frota. Comande suas próprias batalhas.
