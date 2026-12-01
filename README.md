@@ -1,3 +1,42 @@
+<p align="center"><img src="assets/branding/logo.svg" width="750" alt="WMK Naval Warfare"></p>
+
+# WMK Naval Warfare — Release 3.5 (v0.3.5)
+
+Simulador naval 3D experimental para navegador, com cinco classes de navios, submarinos e aviação embarcada. Código aberto sob licença MIT.
+
+## Download e instalação no Windows
+
+**[⬇ Baixar WMK Naval Warfare v0.3.5.zip](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip)** · [Página da Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5)
+
+1. Baixe o ZIP acima (não é necessário baixar o código-fonte separadamente).
+2. Clique com o botão direito no ZIP, escolha **Extrair Tudo** e extraia para uma pasta nova.
+3. Caso não possua Python 3, instale-o em [python.org](https://www.python.org/downloads/windows/) e marque **Add Python to PATH** no instalador.
+4. Feche servidores de versões antigas. Na pasta extraída, execute **INICIAR-SERVIDOR.bat**.
+5. O navegador deverá abrir automaticamente em [http://127.0.0.1:8035/](http://127.0.0.1:8035/). Caso contrário, abra esse endereço manualmente.
+6. Confira a versão 0.3.5 no cabeçalho, selecione uma embarcação e inicie o treinamento. Mantenha a janela do servidor aberta durante o jogo; Ctrl+C encerra o servidor.
+7. Não execute o index.html diretamente pelo explorador, pois o projeto carrega módulos e arquivos JSON via HTTP.
+
+### Controles rápidos — Porta-aviões
+
+| Tecla | Função |
+|---|---|
+| 1 / 2 / 3 / 4 | Caças / torpedeiros / bombardeiros / helicópteros |
+| Enter | Decolar grupo |
+| W / S | Aumentar / reduzir potência |
+| A / D, Q / E | Inclinação / guinada |
+| C / X | Subir / descer |
+| Espaço / clique esquerdo | Modo / equipamento arcade |
+| F | Retornar |
+| V / roda do mouse | Alternar câmera / zoom |
+| F6 | Mostrar ou ocultar instrumentos |
+| F2 / F3 | Editar layout / recuperar painéis |
+
+Se o navegador mostrar uma versão antiga, confira o endereço e pressione Ctrl+F5. Para preservar layouts, exporte o JSON no menu PAINÉIS antes de trocar a porta. Node.js é opcional e necessário apenas para executar os testes (`npm test` ou `TESTAR.bat`).
+
+**Status:** pré-release experimental; 112 testes automatizados aprovados, validação gráfica no Windows ainda pendente. [Manual](docs/manual-0.3.5.html) · [Roadmap](roadmap.html) · [Licença MIT](LICENSE).
+
+## Histórico de desenvolvimento
+
 # Atualização 0.3.5 — Esquadrões exclusivos e câmeras
 
 - 1 Caças / Alpha: foguetes arcade; 2 Torpedeiros / Bravo: exclusivamente torpedos arcade; 3 Bombardeiros / Charlie: exclusivamente bombas arcade; 4 Helicópteros / Delta: suporte. Sem classe multifunção.
@@ -19,13 +58,13 @@
 
 **Base 0.3.0:** 11 aeronaves, quatro grupos independentes, controle coletivo, retorno automático, radar aéreo e workspace. [Roadmap](roadmap.html) · [Manual](docs/manual-0.3.0.html) · [Especificação](docs/CARRIER-DESIGN.md) · [Carrier Lab](labs/carrier.html).
 
-O roteiro 0.3.x está em desenvolvimento. Equipamentos aéreos são efeitos de exercício sem dano naval.
+O roteiro 0.3.x está em desenvolvimento. Desde 0.3.2, os equipamentos aéreos registram HP virtual por regras arcade.
 
 ---
 
 <p align="center"><img src="assets/branding/logo.svg" width="900" alt="WMK Naval Warfare"></p>
 
-**Versão atual 0.2.2 — Ocean Workspace.** Painéis móveis e redimensionáveis com salvamento automático, contatos submarinos e ambiente subaquático procedural. [Manual](docs/manual-0.2.2.html) · [Pesquisa](docs/PESQUISA-SUBMARINA-0.2.2.md) · [74 testes](docs/TESTES-0.2.2.txt).
+**Versão histórica 0.2.2 — Ocean Workspace.** Painéis móveis e redimensionáveis com salvamento automático, contatos submarinos e ambiente subaquático procedural. [Manual](docs/manual-0.2.2.html) · [Pesquisa](docs/PESQUISA-SUBMARINA-0.2.2.md) · [74 testes](docs/TESTES-0.2.2.txt).
 
 # WMK Naval Warfare — 0.2.2 experimental
 
