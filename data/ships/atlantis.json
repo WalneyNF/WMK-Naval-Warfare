@@ -1,0 +1,86 @@
+{
+  "id": "atlantis",
+  "name": "WMK Atlantis",
+  "type": "Cruzador",
+  "length": 152,
+  "width": 16,
+  "speed": 32,
+  "hp": 30000,
+  "turrets": 4,
+  "reload": 3,
+  "damage": 950,
+  "turn": 0.28,
+  "color": [
+    0.47,
+    0.55,
+    0.59
+  ],
+  "turretConfig": [
+    {
+      "reload": 3,
+      "rotationSpeed": 0.7,
+      "mount": 0.36,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 950
+      }
+    },
+    {
+      "reload": 3,
+      "rotationSpeed": 0.7,
+      "mount": 0.245,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 950
+      }
+    },
+    {
+      "reload": 3,
+      "rotationSpeed": 0.7,
+      "mount": -0.285,
+      "facing": 180,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 950
+      }
+    },
+    {
+      "reload": 3,
+      "rotationSpeed": 0.7,
+      "mount": -0.39,
+      "facing": 180,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 950
+      }
+    }
+  ],
+  "torpedoes": [
+    {
+      "side": -1,
+      "reload": 12,
+      "count": 5,
+      "projectile": {
+        "id": "virtual-torpedo",
+        "damage": 1800,
+        "range": 2400
+      }
+    },
+    {
+      "side": 1,
+      "reload": 12,
+      "count": 5,
+      "projectile": {
+        "id": "virtual-torpedo",
+        "damage": 1800,
+        "range": 2400
+      }
+    }
+  ]
+}

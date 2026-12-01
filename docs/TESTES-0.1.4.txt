@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: precisão explícita e compatível nos shaders compartilhados
+ok 1 - precisão explícita e compatível nos shaders compartilhados
+  ---
+  duration_ms: 1.458284
+  type: 'test'
+  ...
+# Subtest: três classes válidas e distintas
+ok 2 - três classes válidas e distintas
+  ---
+  duration_ms: 1.35459
+  type: 'test'
+  ...
+# Subtest: parado não deriva
+ok 3 - parado não deriva
+  ---
+  duration_ms: 0.611077
+  type: 'test'
+  ...
+# Subtest: aceleração gradual e velocidade limitada
+ok 4 - aceleração gradual e velocidade limitada
+  ---
+  duration_ms: 9.373509
+  type: 'test'
+  ...
+# Subtest: leme centraliza e giro depende da velocidade
+ok 5 - leme centraliza e giro depende da velocidade
+  ---
+  duration_ms: 0.461245
+  type: 'test'
+  ...
+# Subtest: ré desloca para trás
+ok 6 - ré desloca para trás
+  ---
+  duration_ms: 0.119007
+  type: 'test'
+  ...
+# Subtest: recarga independente e bloqueia disparo imediato
+ok 7 - recarga independente e bloqueia disparo imediato
+  ---
+  duration_ms: 0.334246
+  type: 'test'
+  ...
+# Subtest: colisão contínua e HP limitado
+ok 8 - colisão contínua e HP limitado
+  ---
+  duration_ms: 0.354897
+  type: 'test'
+  ...
+# Subtest: normalização angular
+ok 9 - normalização angular
+  ---
+  duration_ms: 0.086979
+  type: 'test'
+  ...
+# Subtest: A vira para esquerda visual e D para direita
+ok 10 - A vira para esquerda visual e D para direita
+  ---
+  duration_ms: 0.991572
+  type: 'test'
+  ...
+# Subtest: torres convergem individualmente ao mesmo ponto fixo
+ok 11 - torres convergem individualmente ao mesmo ponto fixo
+  ---
+  duration_ms: 1.096657
+  type: 'test'
+  ...
+# Subtest: mira fixa permanece no ponto durante deslocamento
+ok 12 - mira fixa permanece no ponto durante deslocamento
+  ---
+  duration_ms: 2.408374
+  type: 'test'
+  ...
+# Subtest: projeção da câmera olhando para frente inverte eixo X na tela
+ok 13 - projeção da câmera olhando para frente inverte eixo X na tela
+  ---
+  duration_ms: 6.707463
+  type: 'test'
+  ...
+# Subtest: setores dianteiro e traseiro bloqueiam torres opostas
+ok 14 - setores dianteiro e traseiro bloqueiam torres opostas
+  ---
+  duration_ms: 0.409337
+  type: 'test'
+  ...
+# Subtest: cooldown individual por JSON e salva parcial
+ok 15 - cooldown individual por JSON e salva parcial
+  ---
+  duration_ms: 0.09422
+  type: 'test'
+  ...
+# Subtest: aliado imune a impacto
+ok 16 - aliado imune a impacto
+  ---
+  duration_ms: 0.094991
+  type: 'test'
+  ...
+# Subtest: patrulha desloca alvo
+ok 17 - patrulha desloca alvo
+  ---
+  duration_ms: 0.601372
+  type: 'test'
+  ...
+# Subtest: traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+ok 18 - traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+  ---
+  duration_ms: 1.108024
+  type: 'test'
+  ...
+# Subtest: quatro torres disparam lateralmente com projéteis e cooldown próprios
+ok 19 - quatro torres disparam lateralmente com projéteis e cooldown próprios
+  ---
+  duration_ms: 1.876705
+  type: 'test'
+  ...
+# Subtest: torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+ok 20 - torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+  ---
+  duration_ms: 1.022236
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 128.111651

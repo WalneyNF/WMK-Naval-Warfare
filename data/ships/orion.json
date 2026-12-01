@@ -1,0 +1,75 @@
+{
+  "id": "orion",
+  "name": "WMK Orion",
+  "type": "Contratorpedeiro",
+  "length": 112,
+  "width": 12,
+  "speed": 39,
+  "hp": 18500,
+  "turrets": 3,
+  "reload": 2,
+  "damage": 600,
+  "turn": 0.43,
+  "color": [
+    0.41,
+    0.51,
+    0.54
+  ],
+  "turretConfig": [
+    {
+      "reload": 2,
+      "rotationSpeed": 0.7,
+      "mount": 0.36,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 600
+      }
+    },
+    {
+      "reload": 2,
+      "rotationSpeed": 0.7,
+      "mount": 0.245,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 600
+      }
+    },
+    {
+      "reload": 2,
+      "rotationSpeed": 0.7,
+      "mount": -0.285,
+      "facing": 180,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 600
+      }
+    }
+  ],
+  "torpedoes": [
+    {
+      "side": -1,
+      "reload": 8,
+      "count": 5,
+      "projectile": {
+        "id": "virtual-torpedo",
+        "damage": 2100,
+        "range": 3000
+      }
+    },
+    {
+      "side": 1,
+      "reload": 8,
+      "count": 5,
+      "projectile": {
+        "id": "virtual-torpedo",
+        "damage": 2100,
+        "range": 3000
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+
+> wmk-naval-warfare@0.1.3 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: precisão explícita e compatível nos shaders compartilhados
+ok 1 - precisão explícita e compatível nos shaders compartilhados
+  ---
+  duration_ms: 1.007334
+  type: 'test'
+  ...
+# Subtest: três classes válidas e distintas
+ok 2 - três classes válidas e distintas
+  ---
+  duration_ms: 1.056838
+  type: 'test'
+  ...
+# Subtest: parado não deriva
+ok 3 - parado não deriva
+  ---
+  duration_ms: 0.409968
+  type: 'test'
+  ...
+# Subtest: aceleração gradual e velocidade limitada
+ok 4 - aceleração gradual e velocidade limitada
+  ---
+  duration_ms: 10.762607
+  type: 'test'
+  ...
+# Subtest: leme centraliza e giro depende da velocidade
+ok 5 - leme centraliza e giro depende da velocidade
+  ---
+  duration_ms: 0.590506
+  type: 'test'
+  ...
+# Subtest: ré desloca para trás
+ok 6 - ré desloca para trás
+  ---
+  duration_ms: 0.120108
+  type: 'test'
+  ...
+# Subtest: recarga independente e bloqueia disparo imediato
+ok 7 - recarga independente e bloqueia disparo imediato
+  ---
+  duration_ms: 0.44474
+  type: 'test'
+  ...
+# Subtest: colisão contínua e HP limitado
+ok 8 - colisão contínua e HP limitado
+  ---
+  duration_ms: 0.481364
+  type: 'test'
+  ...
+# Subtest: normalização angular
+ok 9 - normalização angular
+  ---
+  duration_ms: 0.095431
+  type: 'test'
+  ...
+# Subtest: A vira para esquerda visual e D para direita
+ok 10 - A vira para esquerda visual e D para direita
+  ---
+  duration_ms: 1.305787
+  type: 'test'
+  ...
+# Subtest: torres convergem individualmente ao mesmo ponto fixo
+ok 11 - torres convergem individualmente ao mesmo ponto fixo
+  ---
+  duration_ms: 1.309082
+  type: 'test'
+  ...
+# Subtest: mira fixa permanece no ponto durante deslocamento
+ok 12 - mira fixa permanece no ponto durante deslocamento
+  ---
+  duration_ms: 3.522266
+  type: 'test'
+  ...
+# Subtest: projeção da câmera olhando para frente inverte eixo X na tela
+ok 13 - projeção da câmera olhando para frente inverte eixo X na tela
+  ---
+  duration_ms: 8.858212
+  type: 'test'
+  ...
+# Subtest: setores dianteiro e traseiro bloqueiam torres opostas
+ok 14 - setores dianteiro e traseiro bloqueiam torres opostas
+  ---
+  duration_ms: 0.378412
+  type: 'test'
+  ...
+# Subtest: cooldown individual por JSON e salva parcial
+ok 15 - cooldown individual por JSON e salva parcial
+  ---
+  duration_ms: 0.1007
+  type: 'test'
+  ...
+# Subtest: aliado imune a impacto
+ok 16 - aliado imune a impacto
+  ---
+  duration_ms: 0.092627
+  type: 'test'
+  ...
+# Subtest: patrulha desloca alvo
+ok 17 - patrulha desloca alvo
+  ---
+  duration_ms: 0.513021
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 93.85929

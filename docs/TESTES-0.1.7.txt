@@ -1,0 +1,218 @@
+
+> wmk-naval-warfare@0.1.7 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: fantasma mostra prévia de movimento sem modificar alvo nem mira
+ok 1 - fantasma mostra prévia de movimento sem modificar alvo nem mira
+  ---
+  duration_ms: 1.632483
+  type: 'test'
+  ...
+# Subtest: fantasma oculto para aliado, alvo destruído, assistência desligada ou classe sem lançador
+ok 2 - fantasma oculto para aliado, alvo destruído, assistência desligada ou classe sem lançador
+  ---
+  duration_ms: 0.173639
+  type: 'test'
+  ...
+# Subtest: painéis individuais mostram cinco tubos e recarga independente
+ok 3 - painéis individuais mostram cinco tubos e recarga independente
+  ---
+  duration_ms: 0.598152
+  type: 'test'
+  ...
+# Subtest: faixa completa mantém geometria retangular dos dois lados
+ok 4 - faixa completa mantém geometria retangular dos dois lados
+  ---
+  duration_ms: 0.313938
+  type: 'test'
+  ...
+# Subtest: minimapa distribui sete rótulos agrupados sem sobreposição
+ok 5 - minimapa distribui sete rótulos agrupados sem sobreposição
+  ---
+  duration_ms: 0.607295
+  type: 'test'
+  ...
+# Subtest: seleção lateral pela câmera não depende do ponto travado e não tem zona morta
+ok 6 - seleção lateral pela câmera não depende do ponto travado e não tem zona morta
+  ---
+  duration_ms: 0.273147
+  type: 'test'
+  ...
+# Subtest: trajetos virtuais e animação de saída coincidem com a faixa em todos os rumos
+ok 7 - trajetos virtuais e animação de saída coincidem com a faixa em todos os rumos
+  ---
+  duration_ms: 1.761015
+  type: 'test'
+  ...
+# Subtest: V só muda margem visual, sem mudar os cinco trajetos virtuais
+ok 8 - V só muda margem visual, sem mudar os cinco trajetos virtuais
+  ---
+  duration_ms: 0.183233
+  type: 'test'
+  ...
+# Subtest: os dois lados podem ser usados sucessivamente durante recarga do primeiro
+ok 9 - os dois lados podem ser usados sucessivamente durante recarga do primeiro
+  ---
+  duration_ms: 0.430031
+  type: 'test'
+  ...
+# Subtest: precisão explícita e compatível nos shaders compartilhados
+ok 10 - precisão explícita e compatível nos shaders compartilhados
+  ---
+  duration_ms: 0.99253
+  type: 'test'
+  ...
+# Subtest: três classes válidas e distintas
+ok 11 - três classes válidas e distintas
+  ---
+  duration_ms: 1.146839
+  type: 'test'
+  ...
+# Subtest: parado não deriva
+ok 12 - parado não deriva
+  ---
+  duration_ms: 0.431383
+  type: 'test'
+  ...
+# Subtest: aceleração gradual e velocidade limitada
+ok 13 - aceleração gradual e velocidade limitada
+  ---
+  duration_ms: 11.86926
+  type: 'test'
+  ...
+# Subtest: leme centraliza e giro depende da velocidade
+ok 14 - leme centraliza e giro depende da velocidade
+  ---
+  duration_ms: 0.742066
+  type: 'test'
+  ...
+# Subtest: ré desloca para trás
+ok 15 - ré desloca para trás
+  ---
+  duration_ms: 0.20077
+  type: 'test'
+  ...
+# Subtest: recarga independente e bloqueia disparo imediato
+ok 16 - recarga independente e bloqueia disparo imediato
+  ---
+  duration_ms: 0.524442
+  type: 'test'
+  ...
+# Subtest: colisão contínua e HP limitado
+ok 17 - colisão contínua e HP limitado
+  ---
+  duration_ms: 0.475889
+  type: 'test'
+  ...
+# Subtest: normalização angular
+ok 18 - normalização angular
+  ---
+  duration_ms: 0.139488
+  type: 'test'
+  ...
+# Subtest: A vira para esquerda visual e D para direita
+ok 19 - A vira para esquerda visual e D para direita
+  ---
+  duration_ms: 1.639724
+  type: 'test'
+  ...
+# Subtest: torres convergem individualmente ao mesmo ponto fixo
+ok 20 - torres convergem individualmente ao mesmo ponto fixo
+  ---
+  duration_ms: 1.899471
+  type: 'test'
+  ...
+# Subtest: mira fixa permanece no ponto durante deslocamento
+ok 21 - mira fixa permanece no ponto durante deslocamento
+  ---
+  duration_ms: 3.286187
+  type: 'test'
+  ...
+# Subtest: projeção da câmera olhando para frente inverte eixo X na tela
+ok 22 - projeção da câmera olhando para frente inverte eixo X na tela
+  ---
+  duration_ms: 11.931944
+  type: 'test'
+  ...
+# Subtest: setores dianteiro e traseiro bloqueiam torres opostas
+ok 23 - setores dianteiro e traseiro bloqueiam torres opostas
+  ---
+  duration_ms: 0.341118
+  type: 'test'
+  ...
+# Subtest: cooldown individual por JSON e salva parcial
+ok 24 - cooldown individual por JSON e salva parcial
+  ---
+  duration_ms: 0.149803
+  type: 'test'
+  ...
+# Subtest: aliado imune a impacto
+ok 25 - aliado imune a impacto
+  ---
+  duration_ms: 0.149954
+  type: 'test'
+  ...
+# Subtest: patrulha desloca alvo
+ok 26 - patrulha desloca alvo
+  ---
+  duration_ms: 0.48335
+  type: 'test'
+  ...
+# Subtest: traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+ok 27 - traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+  ---
+  duration_ms: 1.480797
+  type: 'test'
+  ...
+# Subtest: quatro torres disparam lateralmente com projéteis e cooldown próprios
+ok 28 - quatro torres disparam lateralmente com projéteis e cooldown próprios
+  ---
+  duration_ms: 2.665332
+  type: 'test'
+  ...
+# Subtest: torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+ok 29 - torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+  ---
+  duration_ms: 1.417673
+  type: 'test'
+  ...
+# Subtest: cinco entidades por lado, JSON individual e recargas separadas
+ok 30 - cinco entidades por lado, JSON individual e recargas separadas
+  ---
+  duration_ms: 0.434127
+  type: 'test'
+  ...
+# Subtest: faixa retangular no lado ativo e largura ajustável
+ok 31 - faixa retangular no lado ativo e largura ajustável
+  ---
+  duration_ms: 0.466776
+  type: 'test'
+  ...
+# Subtest: animação de entrada e expiração no fim do percurso virtual
+ok 32 - animação de entrada e expiração no fim do percurso virtual
+  ---
+  duration_ms: 0.269902
+  type: 'test'
+  ...
+# Subtest: projéteis seguem altura da mira e terminam no ponto selecionado
+ok 33 - projéteis seguem altura da mira e terminam no ponto selecionado
+  ---
+  duration_ms: 1.704921
+  type: 'test'
+  ...
+# Subtest: polígono parcialmente atrás da câmera é recortado sem valores inválidos
+ok 34 - polígono parcialmente atrás da câmera é recortado sem valores inválidos
+  ---
+  duration_ms: 0.465343
+  type: 'test'
+  ...
+1..34
+# tests 34
+# suites 0
+# pass 34
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.912935

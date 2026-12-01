@@ -1,0 +1,54 @@
+{
+  "id": "atlas",
+  "name": "WMK Atlas",
+  "type": "Encouraçado",
+  "length": 224,
+  "width": 31,
+  "speed": 25,
+  "hp": 65000,
+  "turrets": 3,
+  "reload": 6,
+  "damage": 2600,
+  "turn": 0.15,
+  "color": [
+    0.49,
+    0.51,
+    0.53
+  ],
+  "turretConfig": [
+    {
+      "reload": 6,
+      "rotationSpeed": 0.45,
+      "mount": 0.36,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 2600
+      }
+    },
+    {
+      "reload": 6,
+      "rotationSpeed": 0.45,
+      "mount": 0.245,
+      "facing": 0,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 2600
+      }
+    },
+    {
+      "reload": 6,
+      "rotationSpeed": 0.45,
+      "mount": -0.285,
+      "facing": 180,
+      "arc": 125,
+      "projectile": {
+        "id": "virtual-shell",
+        "damage": 2600
+      }
+    }
+  ],
+  "torpedoes": []
+}

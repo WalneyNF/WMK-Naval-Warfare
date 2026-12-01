@@ -1,0 +1,69 @@
+
+> wmk-naval-warfare@0.1.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: precisão explícita e compatível nos shaders compartilhados
+ok 1 - precisão explícita e compatível nos shaders compartilhados
+  ---
+  duration_ms: 1.005844
+  type: 'test'
+  ...
+# Subtest: três classes válidas e distintas
+ok 2 - três classes válidas e distintas
+  ---
+  duration_ms: 0.799357
+  type: 'test'
+  ...
+# Subtest: parado não deriva
+ok 3 - parado não deriva
+  ---
+  duration_ms: 1.082989
+  type: 'test'
+  ...
+# Subtest: aceleração gradual e velocidade limitada
+ok 4 - aceleração gradual e velocidade limitada
+  ---
+  duration_ms: 5.492259
+  type: 'test'
+  ...
+# Subtest: leme centraliza e giro depende da velocidade
+ok 5 - leme centraliza e giro depende da velocidade
+  ---
+  duration_ms: 0.41738
+  type: 'test'
+  ...
+# Subtest: ré desloca para trás
+ok 6 - ré desloca para trás
+  ---
+  duration_ms: 0.125126
+  type: 'test'
+  ...
+# Subtest: recarga independente e bloqueia disparo imediato
+ok 7 - recarga independente e bloqueia disparo imediato
+  ---
+  duration_ms: 0.253586
+  type: 'test'
+  ...
+# Subtest: colisão contínua e HP limitado
+ok 8 - colisão contínua e HP limitado
+  ---
+  duration_ms: 0.213137
+  type: 'test'
+  ...
+# Subtest: normalização angular
+ok 9 - normalização angular
+  ---
+  duration_ms: 0.124575
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 72.015493
+Teste estático de precisão GLSL incluído. Chromium não inicializou EGL neste ambiente; link WebGL real não confirmado.

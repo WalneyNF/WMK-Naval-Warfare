@@ -1,0 +1,44 @@
+{
+  "id": "leviathan",
+  "name": "WMK Leviathan",
+  "type": "Submarino",
+  "length": 90,
+  "width": 10,
+  "speed": 19,
+  "hp": 12000,
+  "turrets": 0,
+  "reload": 0,
+  "damage": 0,
+  "turn": 0.34,
+  "color": [
+    0.23,
+    0.29,
+    0.32
+  ],
+  "turretConfig": [],
+  "torpedoes": [],
+  "maxDepth": 40,
+  "subEquipment": {
+    "direct": {
+      "name": "WMK T-01",
+      "damage": 3500,
+      "speed": 60,
+      "duration": 25,
+      "reload": 12
+    },
+    "guided": {
+      "name": "WMK T-02",
+      "damage": 2200,
+      "speed": 60,
+      "duration": 30,
+      "reload": 15
+    },
+    "experimental": {
+      "name": "WMK T-03",
+      "damage": 1500,
+      "speed": 75,
+      "duration": 12,
+      "reload": 8
+    }
+  }
+}

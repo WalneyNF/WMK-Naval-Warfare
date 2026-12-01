@@ -1,0 +1,460 @@
+
+> wmk-naval-warfare@0.2.2 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: painéis individuais mostram cinco tubos e recarga independente
+ok 1 - painéis individuais mostram cinco tubos e recarga independente
+  ---
+  duration_ms: 1.489456
+  type: 'test'
+  ...
+# Subtest: faixa completa mantém geometria retangular dos dois lados
+ok 2 - faixa completa mantém geometria retangular dos dois lados
+  ---
+  duration_ms: 0.307065
+  type: 'test'
+  ...
+# Subtest: minimapa distribui sete rótulos agrupados sem sobreposição
+ok 3 - minimapa distribui sete rótulos agrupados sem sobreposição
+  ---
+  duration_ms: 0.613158
+  type: 'test'
+  ...
+# Subtest: seleção lateral pela câmera não depende do ponto travado e não tem zona morta
+ok 4 - seleção lateral pela câmera não depende do ponto travado e não tem zona morta
+  ---
+  duration_ms: 0.826964
+  type: 'test'
+  ...
+# Subtest: trajetos virtuais e animação de saída coincidem com a faixa em todos os rumos
+ok 5 - trajetos virtuais e animação de saída coincidem com a faixa em todos os rumos
+  ---
+  duration_ms: 2.286888
+  type: 'test'
+  ...
+# Subtest: V só muda margem visual, sem mudar os cinco trajetos virtuais
+ok 6 - V só muda margem visual, sem mudar os cinco trajetos virtuais
+  ---
+  duration_ms: 0.187538
+  type: 'test'
+  ...
+# Subtest: os dois lados podem ser usados sucessivamente durante recarga do primeiro
+ok 7 - os dois lados podem ser usados sucessivamente durante recarga do primeiro
+  ---
+  duration_ms: 0.381816
+  type: 'test'
+  ...
+# Subtest: os dez painéis possuem identificadores e atalhos únicos
+ok 8 - os dez painéis possuem identificadores e atalhos únicos
+  ---
+  duration_ms: 1.536115
+  type: 'test'
+  ...
+# Subtest: arraste limitado aos limites da janela
+ok 9 - arraste limitado aos limites da janela
+  ---
+  duration_ms: 2.231665
+  type: 'test'
+  ...
+# Subtest: layout válido conserva posição e visibilidade
+ok 10 - layout válido conserva posição e visibilidade
+  ---
+  duration_ms: 0.399402
+  type: 'test'
+  ...
+# Subtest: dados inválidos não corrompem estado
+ok 11 - dados inválidos não corrompem estado
+  ---
+  duration_ms: 0.234117
+  type: 'test'
+  ...
+# Subtest: ocultar e mover são operações independentes
+ok 12 - ocultar e mover são operações independentes
+  ---
+  duration_ms: 0.556174
+  type: 'test'
+  ...
+# Subtest: alterar um painel preserva os demais
+ok 13 - alterar um painel preserva os demais
+  ---
+  duration_ms: 0.1959
+  type: 'test'
+  ...
+# Subtest: dimensões são persistidas junto com posição e visibilidade
+ok 14 - dimensões são persistidas junto com posição e visibilidade
+  ---
+  duration_ms: 0.496986
+  type: 'test'
+  ...
+# Subtest: redimensionamento respeita área disponível e tamanho mínimo
+ok 15 - redimensionamento respeita área disponível e tamanho mínimo
+  ---
+  duration_ms: 0.280385
+  type: 'test'
+  ...
+# Subtest: tamanho inválido não é armazenado e layout antigo continua válido
+ok 16 - tamanho inválido não é armazenado e layout antigo continua válido
+  ---
+  duration_ms: 0.531758
+  type: 'test'
+  ...
+# Subtest: impacto de torpedo virtual na extremidade do casco e remoção individual
+ok 17 - impacto de torpedo virtual na extremidade do casco e remoção individual
+  ---
+  duration_ms: 1.356099
+  type: 'test'
+  ...
+# Subtest: colisão orientada: proa e popa cobertas, disparo paralelo fora do casco não acerta
+ok 18 - colisão orientada: proa e popa cobertas, disparo paralelo fora do casco não acerta
+  ---
+  duration_ms: 0.166817
+  type: 'test'
+  ...
+# Subtest: impacto consome entidade apenas uma vez e considera o primeiro casco
+ok 19 - impacto consome entidade apenas uma vez e considera o primeiro casco
+  ---
+  duration_ms: 0.323129
+  type: 'test'
+  ...
+# Subtest: cinco torpedos lançados pelo sistema completo registram dano ao cruzar casco
+ok 20 - cinco torpedos lançados pelo sistema completo registram dano ao cruzar casco
+  ---
+  duration_ms: 5.43457
+  type: 'test'
+  ...
+# Subtest: costa impede jogador de entrar e mantém distância para toda a extensão do casco
+ok 21 - costa impede jogador de entrar e mantém distância para toda a extensão do casco
+  ---
+  duration_ms: 0.592347
+  type: 'test'
+  ...
+# Subtest: bot no centro do obstáculo é retirado e volta à patrulha
+ok 22 - bot no centro do obstáculo é retirado e volta à patrulha
+  ---
+  duration_ms: 1.931181
+  type: 'test'
+  ...
+# Subtest: três presets virtuais em ambos os lados e faixa com a mesma direção das entidades
+ok 23 - três presets virtuais em ambos os lados e faixa com a mesma direção das entidades
+  ---
+  duration_ms: 0.811062
+  type: 'test'
+  ...
+# Subtest: telemetria só exibe inimigo vivo e utiliza estado atual
+ok 24 - telemetria só exibe inimigo vivo e utiliza estado atual
+  ---
+  duration_ms: 0.246134
+  type: 'test'
+  ...
+# Subtest: radar: centro, proa fixa e modos
+ok 25 - radar: centro, proa fixa e modos
+  ---
+  duration_ms: 1.168761
+  type: 'test'
+  ...
+# Subtest: submarino altera profundidade gradualmente; porta-aviões possui JSON próprio
+ok 26 - submarino altera profundidade gradualmente; porta-aviões possui JSON próprio
+  ---
+  duration_ms: 0.732415
+  type: 'test'
+  ...
+# Subtest: patrulhas com potência distinta alcançam velocidades diferentes
+ok 27 - patrulhas com potência distinta alcançam velocidades diferentes
+  ---
+  duration_ms: 7.531036
+  type: 'test'
+  ...
+# Subtest: ecossistema procedural determinístico e limitado
+ok 28 - ecossistema procedural determinístico e limitado
+  ---
+  duration_ms: 2.469728
+  type: 'test'
+  ...
+# Subtest: cardumes animados e vegetação estática em posição
+ok 29 - cardumes animados e vegetação estática em posição
+  ---
+  duration_ms: 1.136593
+  type: 'test'
+  ...
+# Subtest: geometria do fundo e animais tem triângulos finitos
+ok 30 - geometria do fundo e animais tem triângulos finitos
+  ---
+  duration_ms: 1.186598
+  type: 'test'
+  ...
+# Subtest: precisão explícita e compatível nos shaders compartilhados
+ok 31 - precisão explícita e compatível nos shaders compartilhados
+  ---
+  duration_ms: 1.247678
+  type: 'test'
+  ...
+# Subtest: cinco classes válidas e distintas
+ok 32 - cinco classes válidas e distintas
+  ---
+  duration_ms: 0.943528
+  type: 'test'
+  ...
+# Subtest: parado não deriva
+ok 33 - parado não deriva
+  ---
+  duration_ms: 0.527451
+  type: 'test'
+  ...
+# Subtest: aceleração gradual e velocidade limitada
+ok 34 - aceleração gradual e velocidade limitada
+  ---
+  duration_ms: 11.282202
+  type: 'test'
+  ...
+# Subtest: leme centraliza e giro depende da velocidade
+ok 35 - leme centraliza e giro depende da velocidade
+  ---
+  duration_ms: 0.713067
+  type: 'test'
+  ...
+# Subtest: ré desloca para trás
+ok 36 - ré desloca para trás
+  ---
+  duration_ms: 0.275848
+  type: 'test'
+  ...
+# Subtest: recarga independente e bloqueia disparo imediato
+ok 37 - recarga independente e bloqueia disparo imediato
+  ---
+  duration_ms: 0.528413
+  type: 'test'
+  ...
+# Subtest: colisão contínua e HP limitado
+ok 38 - colisão contínua e HP limitado
+  ---
+  duration_ms: 0.694829
+  type: 'test'
+  ...
+# Subtest: normalização angular
+ok 39 - normalização angular
+  ---
+  duration_ms: 0.159105
+  type: 'test'
+  ...
+# Subtest: A vira para esquerda visual e D para direita
+ok 40 - A vira para esquerda visual e D para direita
+  ---
+  duration_ms: 1.320426
+  type: 'test'
+  ...
+# Subtest: torres convergem individualmente ao mesmo ponto fixo
+ok 41 - torres convergem individualmente ao mesmo ponto fixo
+  ---
+  duration_ms: 1.87691
+  type: 'test'
+  ...
+# Subtest: mira fixa permanece no ponto durante deslocamento
+ok 42 - mira fixa permanece no ponto durante deslocamento
+  ---
+  duration_ms: 3.65185
+  type: 'test'
+  ...
+# Subtest: projeção da câmera olhando para frente inverte eixo X na tela
+ok 43 - projeção da câmera olhando para frente inverte eixo X na tela
+  ---
+  duration_ms: 10.576107
+  type: 'test'
+  ...
+# Subtest: setores dianteiro e traseiro bloqueiam torres opostas
+ok 44 - setores dianteiro e traseiro bloqueiam torres opostas
+  ---
+  duration_ms: 0.422917
+  type: 'test'
+  ...
+# Subtest: cooldown individual por JSON e salva parcial
+ok 45 - cooldown individual por JSON e salva parcial
+  ---
+  duration_ms: 0.146688
+  type: 'test'
+  ...
+# Subtest: aliado imune a impacto
+ok 46 - aliado imune a impacto
+  ---
+  duration_ms: 0.145725
+  type: 'test'
+  ...
+# Subtest: patrulha desloca alvo
+ok 47 - patrulha desloca alvo
+  ---
+  duration_ms: 0.819804
+  type: 'test'
+  ...
+# Subtest: traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+ok 48 - traseiras acompanham a mira mesmo fora do setor, sem disparar pela proa
+  ---
+  duration_ms: 2.764435
+  type: 'test'
+  ...
+# Subtest: quatro torres disparam lateralmente com projéteis e cooldown próprios
+ok 49 - quatro torres disparam lateralmente com projéteis e cooldown próprios
+  ---
+  duration_ms: 4.162816
+  type: 'test'
+  ...
+# Subtest: torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+ok 50 - torpedos nos dois tipos e recarga independente, encouraçado sem lançadores
+  ---
+  duration_ms: 0.887665
+  type: 'test'
+  ...
+# Subtest: cinco entidades por lado, JSON individual e recargas separadas
+ok 51 - cinco entidades por lado, JSON individual e recargas separadas
+  ---
+  duration_ms: 0.36434
+  type: 'test'
+  ...
+# Subtest: faixa retangular no lado ativo e largura ajustável
+ok 52 - faixa retangular no lado ativo e largura ajustável
+  ---
+  duration_ms: 0.450498
+  type: 'test'
+  ...
+# Subtest: animação de entrada e expiração no fim do percurso virtual
+ok 53 - animação de entrada e expiração no fim do percurso virtual
+  ---
+  duration_ms: 0.42542
+  type: 'test'
+  ...
+# Subtest: projéteis seguem altura da mira e terminam no ponto selecionado
+ok 54 - projéteis seguem altura da mira e terminam no ponto selecionado
+  ---
+  duration_ms: 1.831653
+  type: 'test'
+  ...
+# Subtest: polígono parcialmente atrás da câmera é recortado sem valores inválidos
+ok 55 - polígono parcialmente atrás da câmera é recortado sem valores inválidos
+  ---
+  duration_ms: 0.540511
+  type: 'test'
+  ...
+# Subtest: botão direito não seleciona contatos do submarino
+ok 56 - botão direito não seleciona contatos do submarino
+  ---
+  duration_ms: 0.69515
+  type: 'test'
+  ...
+# Subtest: interface diferencia seleção, marca ativa e recarga
+ok 57 - interface diferencia seleção, marca ativa e recarga
+  ---
+  duration_ms: 1.067482
+  type: 'test'
+  ...
+# Subtest: C sobe e X desce em passos de 10 m; Q/E permanecem
+ok 58 - C sobe e X desce em passos de 10 m; Q/E permanecem
+  ---
+  duration_ms: 0.902948
+  type: 'test'
+  ...
+# Subtest: profundidade permanece no intervalo configurado
+ok 59 - profundidade permanece no intervalo configurado
+  ---
+  duration_ms: 0.640398
+  type: 'test'
+  ...
+# Subtest: C e X não alteram profundidade de navio de superfície
+ok 60 - C e X não alteram profundidade de navio de superfície
+  ---
+  duration_ms: 0.134299
+  type: 'test'
+  ...
+# Subtest: câmera externa e periscópio na superfície; câmera imersa em profundidade
+ok 61 - câmera externa e periscópio na superfície; câmera imersa em profundidade
+  ---
+  duration_ms: 0.321296
+  type: 'test'
+  ...
+# Subtest: seis tubos independentes, quatro na proa e dois na popa
+ok 62 - seis tubos independentes, quatro na proa e dois na popa
+  ---
+  duration_ms: 1.153489
+  type: 'test'
+  ...
+# Subtest: cada equipamento usa JSON e recarga independente
+ok 63 - cada equipamento usa JSON e recarga independente
+  ---
+  duration_ms: 0.539569
+  type: 'test'
+  ...
+# Subtest: marca arcade exige pulso e contato inimigo; expira
+ok 64 - marca arcade exige pulso e contato inimigo; expira
+  ---
+  duration_ms: 0.261478
+  type: 'test'
+  ...
+# Subtest: token direto registra dano virtual e desaparece
+ok 65 - token direto registra dano virtual e desaparece
+  ---
+  duration_ms: 0.417899
+  type: 'test'
+  ...
+# Subtest: token guiado arcade respeita equipe e dano individual
+ok 66 - token guiado arcade respeita equipe e dano individual
+  ---
+  duration_ms: 1.285974
+  type: 'test'
+  ...
+# Subtest: colisão por camada de profundidade
+ok 67 - colisão por camada de profundidade
+  ---
+  duration_ms: 0.163182
+  type: 'test'
+  ...
+# Subtest: bateria e ar caem durante mergulho e recuperam na superfície
+ok 68 - bateria e ar caem durante mergulho e recuperam na superfície
+  ---
+  duration_ms: 0.192495
+  type: 'test'
+  ...
+# Subtest: autonomia esgotada solicita superfície e para a propulsão
+ok 69 - autonomia esgotada solicita superfície e para a propulsão
+  ---
+  duration_ms: 0.219886
+  type: 'test'
+  ...
+# Subtest: limite de fundo e profundidade configurável
+ok 70 - limite de fundo e profundidade configurável
+  ---
+  duration_ms: 0.271242
+  type: 'test'
+  ...
+# Subtest: sonar arcade expande contatos temporariamente
+ok 71 - sonar arcade expande contatos temporariamente
+  ---
+  duration_ms: 0.523065
+  type: 'test'
+  ...
+# Subtest: reparo com limite e cooldown
+ok 72 - reparo com limite e cooldown
+  ---
+  duration_ms: 0.172285
+  type: 'test'
+  ...
+# Subtest: academia: mergulho, pulso e retorno
+ok 73 - academia: mergulho, pulso e retorno
+  ---
+  duration_ms: 0.099688
+  type: 'test'
+  ...
+# Subtest: navios de superfície não recebem estado de submarino
+ok 74 - navios de superfície não recebem estado de submarino
+  ---
+  duration_ms: 0.060249
+  type: 'test'
+  ...
+1..74
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 246.6429
+
+Validação gráfica: Chromium bloqueou a navegação local (ERR_BLOCKED_BY_ADMINISTRATOR). Arraste, shaders e BAT ainda requerem teste em Windows.

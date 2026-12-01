@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {seaLife} from '../src/sea-life.js';import {seabed,fish,kelp} from '../src/gl.js';
+test('ecossistema procedural determinístico e limitado',()=>{const a=seaLife(100,200,1,.85);assert.deepEqual(a,seaLife(100,200,1,.85));assert.equal(a.length,59);assert.ok(a.every(o=>o.pos.every(Number.isFinite)));assert.ok(seaLife(100,200,1,.6).length<a.length);});
+test('cardumes animados e vegetação estática em posição',()=>{const a=seaLife(100,200,1),b=seaLife(100,200,2);assert.notDeepEqual(a.filter(o=>o.model==='fish').map(o=>o.pos),b.filter(o=>o.model==='fish').map(o=>o.pos));assert.deepEqual(a.filter(o=>o.model==='kelp').map(o=>o.pos),b.filter(o=>o.model==='kelp').map(o=>o.pos));});
+test('geometria do fundo e animais tem triângulos finitos',()=>{for(const m of [seabed(8,600),fish(),kelp()]){assert.ok(m.a.length>0&&m.a.length%18===0);assert.ok(m.a.every(Number.isFinite));}});

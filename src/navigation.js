@@ -1,0 +1,7 @@
+// Colisões e patrulha da simulação fictícia. Margem conservadora cobre o relevo procedural.
+export const islandLimit=(ship,r)=>r*1.26+Math.hypot(ship.spec.length,ship.spec.width)/2+3;
+export function resolveLand(ship,islands,bot=false){let hit=false;for(let pass=0;pass<4;pass++)for(const [x,z,r] of islands){const limit=islandLimit(ship,r),dx=ship.x-x,dz=ship.z-z,d=Math.hypot(dx,dz);if(d>=limit)continue;const nx=d>1e-7?dx/d:Math.sin(ship.yaw+Math.PI),nz=d>1e-7?dz/d:Math.cos(ship.yaw+Math.PI);ship.x=x+nx*(limit+.05);ship.z=z+nz*(limit+.05);ship.speed=0;ship.rudder=0;if(bot){ship.yaw=Math.atan2(nx,nz);ship.patrolTurn=ship.baseTurn||.08;}else ship.power=1;hit=true;}return hit;}
+export function segmentHull(a,b,t){ // volume simplificado do casco, orientado pelo rumo
+ const c=Math.cos(t.yaw),s=Math.sin(t.yaw),local=p=>{const x=p.x-t.x,z=p.z-t.z;return [c*x-s*z,s*x+c*z];};const p=local(a),q=local(b),half=[t.spec.width*.54+1,t.spec.length*.5+1];let lo=0,hi=1;for(let k=0;k<2;k++){const d=q[k]-p[k];if(Math.abs(d)<1e-9){if(Math.abs(p[k])>half[k])return null;continue;}let u=(-half[k]-p[k])/d,v=(half[k]-p[k])/d;if(u>v)[u,v]=[v,u];lo=Math.max(lo,u);hi=Math.min(hi,v);if(lo>hi)return null;}return lo;
+}
+export function targetTelemetry(ship,target){if(!target||target.hp<=0||target.team!=='red')return null;return {name:target.callsign||target.spec.name,type:target.spec.type,hp:target.hp,maxHp:target.spec.hp,speed:target.speed,distance:Math.hypot(target.x-ship.x,target.z-ship.z),heading:((-target.yaw*180/Math.PI+360)%360),x:target.x,z:target.z};}

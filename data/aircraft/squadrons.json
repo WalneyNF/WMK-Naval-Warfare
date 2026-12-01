@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Alpha",
+    "name": "Falcon",
+    "kind": "fighter",
+    "count": 3,
+    "speed": 95,
+    "climb": 32,
+    "color": [
+      0.58,
+      0.7,
+      0.78
+    ],
+    "equipment": [
+      "foguete"
+    ],
+    "startAltitude": 380,
+    "role": "Caças"
+  },
+  {
+    "id": "Bravo",
+    "name": "Thunder",
+    "kind": "torpedeiro",
+    "count": 3,
+    "speed": 76,
+    "climb": 25,
+    "color": [
+      0.7,
+      0.64,
+      0.49
+    ],
+    "equipment": [
+      "torpedo"
+    ],
+    "startAltitude": 480,
+    "role": "Torpedeiros"
+  },
+  {
+    "id": "Charlie",
+    "name": "Sentinel",
+    "kind": "bomber",
+    "count": 3,
+    "speed": 60,
+    "climb": 20,
+    "color": [
+      0.68,
+      0.77,
+      0.66
+    ],
+    "equipment": [
+      "bomba"
+    ],
+    "startAltitude": 650,
+    "role": "Bombardeiros"
+  },
+  {
+    "id": "Delta",
+    "name": "Rescue",
+    "kind": "heli",
+    "count": 2,
+    "speed": 42,
+    "climb": 16,
+    "color": [
+      0.89,
+      0.52,
+      0.25
+    ],
+    "equipment": [],
+    "startAltitude": 260,
+    "role": "Helicópteros"
+  }
+]
