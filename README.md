@@ -4,7 +4,14 @@
 
 **Autor:** Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) · [WalneyNF](https://github.com/WalneyNF) · Copyright © 2026. **[Licença MIT](LICENSE)**: uso, modificação, distribuição e comercialização permitidos, preservando o aviso de copyright e o texto da licença. Software sem garantias.
 
-## Download — Release 0.6.0 (versão experimental)
+## 🚢 BAIXE AGORA — WMK Naval Warfare 0.6.0
+
+| Versão | Situação | Download |
+|---|---|---|
+| **0.6.0** | **Versão recomendada para testes** | **[⬇ Baixar ZIP 0.6.0](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/0.6.0/WMK-Naval-Warfare-v0.6.0.zip)** |
+| 0.3.5 | Versão histórica | [Baixar ZIP 0.3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip) |
+
+> **Importante:** baixe o ZIP anexado à Release (Assets), não o arquivo automático Source code. A tag 0.6.0 referencia um snapshot anterior; o README atualizado e os experimentos estão na [branch main](https://github.com/WalneyNF/WMK-Naval-Warfare/tree/main).
 
 [![Baixar versão 0.6.0](https://img.shields.io/badge/Download-0.6.0-238636?style=for-the-badge&logo=github)](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/0.6.0/WMK-Naval-Warfare-v0.6.0.zip)
 
