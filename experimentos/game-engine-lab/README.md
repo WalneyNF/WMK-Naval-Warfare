@@ -1,26 +1,24 @@
-# WMK Game Engine Lab 0.4.0 — Blender Bridge
+# WMK Game Engine Lab 1.0.0 — edição experimental
 **Walney Moreira Klein — walneyk@hotmail.com · MIT · 2026**
 
-Laboratório independente do [WMK Naval Warfare](https://github.com/WalneyNF/WMK-Naval-Warfare). Ponte local entre JavaScript, Python e Blender, com ferramentas de geometria, materiais e física educacional. O jogo final não precisa de Blender: a produção exporta GLB e configurações JSON.
+Laboratório independente do Naval Warfare, para pesquisa de modelagem 3D, materiais, texturas, física, animação e comunicação JavaScript/Python/Blender. A numeração 1.0.0 identifica uma distribuição de testes, não um motor completo ou pronto para produção.
 
-## Instalação (Windows)
-1. Extraia o ZIP inteiro, em pasta nova. Tenha Python 3 no PATH; Blender é opcional. Não é necessário Node.js para executar.
-2. Execute `INICIAR-LAB.bat` e abra http://127.0.0.1:8076/. A detecção busca Blender no PATH, na variável `WMK_BLENDER` e nas instalações usuais do Windows.
-3. Se não localizar, encerre o servidor e execute `INICIAR-COM-BLENDER.bat`. Informe o caminho completo do executável, sem aspas, por exemplo `C:\Program Files\Blender Foundation\Blender 4.5\blender.exe` (ajuste à instalação real).
-4. Na aba Blender Bridge, teste primeiro **Amostras com bevel**, sem render PNG. Depois teste H-42 e selecione o grupo de material. Clique **Gerar com Blender**. Use **Abrir resultado na Cena** quando o job concluir. O primeiro modelo deve ser pequeno; renderização CPU pode exceder o limite de 240 segundos.
-5. Na aba Cena, importe GLB próprio ou abra H-42 demo; clique na hierarquia, isole uma peça, mude a cor de prévia, exporte JSON. Na aba Materiais / Nós, use o Asset Factory anterior (biblioteca independente; exporte GLB e importe na Cena). Geometria abre o comparador original. Física contém quatro testes com telemetria e CSV. Documentação abre o manual.
+## Distribuição local
+O ZIP 1.0.0 entregue para testes contém 133 arquivos, incluindo o Asset Factory 0.3.1. Extraia integralmente e execute INICIAR-LAB.bat. Acesse http://127.0.0.1:8086/. Python 3 no PATH. Blender opcional; se necessário, execute INICIAR-COM-BLENDER.bat e informe o executável. Não há dependência de CDN no runtime. O pacote executável ainda não está publicado integralmente nesta pasta; não confunda esta documentação com uma distribuição completa.
 
-## Escopo
-- Visor WebGL 1 de GLB estático com hierarquia transformada, cor base e normais. Não mostra texturas do GLB nem animações; use a aba Material Studio para prévia PBR aproximada. As edições de cor da Cena não modificam o GLB.
-- Blender Bridge importa H-42 existente e edita um grupo de material; amostras são geradas por bpy com bevel real. Exporta GLB e .blend, PNG opcional. Não é reconstrução avançada do H-42, ainda não gera cockpit, UV novo, baking ou retopologia.
-- Quatro experimentos numéricos em 1 grau de liberdade, não motor 3D de colisão. Sem integração física com o jogo. Rapier, animações, lógica visual e IA são fases futuras.
-- Áreas Materiais e Geometria incorporam Asset Factory 0.3.1 sem alterações de motor; estados não são compartilhados automaticamente com a Cena. Intercâmbio por GLB/JSON.
-- A ponte aceita apenas operações permitidas. Não expor a porta à rede; não executar Blender de origem desconhecida. A execução real do bpy ainda precisa ser validada no computador com Blender.
+## As 12 áreas
+Cena, Modelagem, Material da peça, Texturas/UV, Física 3D, Animação, Lógica/SDK, Blender Bridge, Materiais/Nós, Comparador, Física 1D e Documentação. As sete primeiras compartilham seleção e objetos. O editor de nós preservado troca dados com a Cena via JSON/GLB.
 
-## Documentação
-[Manual HTML](docs/MANUAL.html) · [Arquitetura](docs/ARQUITETURA.md) · [Física](docs/FISICA.md) · [Roadmap e referências](docs/ROADMAP.md) · [Testes](docs/TESTES.txt)
+## Implementação
+- GLB estático com UV0, mapas embutidos, PBR aproximado e transparência alfa; 68 peças H-42; transformações XYZ; seleção, duplicação, exclusão, isolamento e undo/redo.
+- Primitivas cubo/esfera/cilindro/loft em JS; primitivas equivalentes e bevel de cubo via bpy.
+- Materiais por peça, dez presets, importação de receitas, grafos e bibliotecas JSON; geração de mapas PNG, imagens base reduzidas a 128x128, repetição UV.
+- Contatos 3D entre caixas AABB e esferas, gravidade, atrito, restituição, massas, corpos estáticos/dinâmicos e passo fixo de 120 Hz; sem dinâmica angular, joints, CCD ou Rapier.
+- Keyframes de posição, rotação Euler e escala; interpolação linear. Lógica inicial de rotação e auditoria determinística, sem agentes IA conectados.
+- Projeto WMK v2 guarda GLB original e estados; exportação GLB grava pose estática, não física/animação.
+- Ponte HTTP local restrita a receitas permitidas, gera GLB/.blend/PNG opcional, sem execução arbitrária via navegador.
 
-## Desenvolvedores
-`npm test` (Node.js) e `python -m unittest discover -s tests -p "test_*.py"`. Teste HTTP usa um executável simulado para conferir orquestração, não Blender real. O Asset Factory possui testes próprios. `python bridge/server.py --port 8076 --no-browser` é alternativa aos BATs. Saídas em `output/<id>/` (não versionar). Licença MIT para código e assets próprios; Blender externo sob GPL, sem redistribuição do Blender. Sem dependências de CDN.
+## Validação
+65 testes aprovados no pacote local: 32 Node + 11 Python do Lab, 15 Node + 7 Python do Asset Factory. UI e Blender testados via simulação; Chromium bloqueou localhost e Blender real indisponível no ambiente de desenvolvimento. Validação gráfica e bpy reais pendentes no Windows. Não altera a Release 0.6.0 nem integra automaticamente os assets ao jogo.
 
-**Publicação GitHub:** esta pasta apresenta documentação; os arquivos executáveis e assets referenciados estão no pacote ZIP local, ainda não sincronizados.
+[Roadmap](ROADMAP.md) · [Pesquisa de materiais](../material-studio/README.md)
