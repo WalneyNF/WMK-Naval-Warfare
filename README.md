@@ -4,13 +4,29 @@
 
 **Autor:** Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) · [WalneyNF](https://github.com/WalneyNF) · Copyright © 2026. **[Licença MIT](LICENSE)**: uso, modificação, distribuição e comercialização permitidos, preservando o aviso de copyright e o texto da licença. Software sem garantias.
 
-## Executar 0.6.0 (pacote experimental)
+## Download — Release 0.6.0 (versão experimental)
 
-1. Extraia todo o ZIP em uma pasta nova, instale Python 3 se necessário e feche servidores antigos.
-2. Execute `INICIAR-SERVIDOR.bat`. Endereço: http://127.0.0.1:8060/.
-3. Confira 0.6.0 no cabeçalho. Abra ACADEMIA para os treinamentos e estúdios.
-4. F7: Camera Studio. F8: câmeras navais de observação. V: câmeras aéreas. Roda: zoom. F6: instrumentos. F2/F3: layout.
-5. Node.js é opcional para `npm test`.
+[![Baixar versão 0.6.0](https://img.shields.io/badge/Download-0.6.0-238636?style=for-the-badge&logo=github)](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/0.6.0/WMK-Naval-Warfare-v0.6.0.zip)
+
+**[Baixar WMK-Naval-Warfare-v0.6.0.zip](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/0.6.0/WMK-Naval-Warfare-v0.6.0.zip)** · [Página da Release 0.6.0](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/0.6.0) · [Todas as versões](https://github.com/WalneyNF/WMK-Naval-Warfare/releases)
+
+A versão 0.6.0 está disponível para testes públicos como **pré-release**. Inclui a Academia Naval, o estaleiro procedural, câmeras configuráveis, novos laboratórios e melhorias nos modelos 3D e no oceano. O jogo é gratuito e de código aberto, sob licença MIT.
+
+Na página da Release, abra **Assets** e escolha o arquivo `WMK-Naval-Warfare-v0.6.0.zip`. Prefira esse pacote ao arquivo automático *Source code (zip)* se desejar testar a distribuição publicada.
+
+## Instalação e execução no Windows
+
+1. Baixe o ZIP da Release 0.6.0 no link acima.
+2. Clique com o botão direito no arquivo e selecione **Extrair Tudo**. Escolha uma pasta nova.
+3. Se necessário, instale [Python 3 para Windows](https://www.python.org/downloads/windows/) e marque **Add Python to PATH**.
+4. Feche servidores de versões anteriores. Na pasta extraída, execute `INICIAR-SERVIDOR.bat`.
+5. Acesse [http://127.0.0.1:8060/](http://127.0.0.1:8060/) no navegador. Mantenha a janela do servidor aberta durante o jogo.
+6. Confira a versão 0.6.0 no cabeçalho e escolha uma embarcação ou abra **ACADEMIA** para acessar os treinamentos e estúdios. Acesso direto: [Academia Naval](http://127.0.0.1:8060/academy.html).
+7. Para encerrar o servidor, pressione Ctrl+C na janela do terminal.
+
+**Controles rápidos:** F7 — Camera Studio; F8 — câmeras navais; V — câmeras aéreas; roda do mouse — zoom; F6 — instrumentos; F2/F3 — organização e recuperação dos painéis.
+
+**Requisitos:** navegador com WebGL habilitado e Python 3. Node.js é opcional, apenas para executar `npm test`. Se aparecer uma versão antiga, verifique a porta e pressione Ctrl+F5. Não abra `index.html` diretamente pelo explorador: o jogo carrega módulos e arquivos JSON via HTTP.
 
 ## Experimentos de modelagem e materiais — Asset Factory 0.3.1
 
@@ -19,7 +35,8 @@
 - [Pesquisa Blender e Unreal](experimentos/material-studio/README.md) · [Código do Asset Factory](experimentos/material-studio/asset-factory/README.md).
 - Com o servidor do jogo ligado, abra [Material Studio](experimentos/material-studio/asset-factory/materials/) ou [Comparador](experimentos/material-studio/asset-factory/viewer/). Use as abas Materiais / Editor de nós. Alternativamente, execute o BAT do laboratório (porta 8075).
 - Presets PBR, 14 tipos de nós, cinco exemplos JSON, 68 peças independentes, mapas PNG e GLB. A aplicação de materiais ainda é experimental e não altera automaticamente os modelos do jogo.
-- [Release histórica 3.5 — baixar ZIP](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip). Para 0.6.0 use o pacote consolidado ou a branch main após sincronização; não confunda com a Release 3.5.
+- Os experimentos de materiais da branch `main` evoluem separadamente da distribuição da Release 0.6.0. Para acessar a revisão mais recente dos experimentos, consulte a pasta [experimentos](experimentos/).
+- [Release histórica 0.3.5 — baixar ZIP](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip).
 
 ## Novidades
 
@@ -57,7 +74,7 @@ O projeto é open source sob [Licença MIT](LICENSE). Uso, estudo, modificação
 - [Arquitetura e contratos JSON](docs/ACADEMIA-ARQUITETURA.md) · [Originalidade](docs/ORIGINALIDADE.md) · [Testes](docs/TESTES-0.5.0.txt)
 - [Presets de treinamento](data/exercises/) · [Estudo NAM Atlântico](docs/REFERENCIAS-NAM-0.3.9.html)
 
-**Escopo:** elevador de logística 2D isolado; presets de clima visuais; física arcade compartilhada. Ainda não concluídos interiores 3D, controle individual completo, editor de regras livre, campanhas, todos os exercícios propostos e integração física do hangar. Sem multiplayer. O pacote local não é uma Release publicada no GitHub; a [Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5) é o download histórico anterior.
+**Escopo:** elevador de logística 2D isolado; presets de clima visuais; física arcade compartilhada. Ainda não concluídos interiores 3D, controle individual completo, editor de regras livre, campanhas, todos os exercícios propostos e integração física do hangar. Sem multiplayer. A versão 0.5.0 é um marco histórico do desenvolvimento; para testar a distribuição publicada mais recente, consulte a [Release 0.6.0](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/0.6.0).
 
 ---
 ## Histórico das versões anteriores
