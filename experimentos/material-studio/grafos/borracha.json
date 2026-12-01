@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "surface",
+      "type": "color",
+      "x": 20,
+      "y": 35,
+      "params": {
+        "color": "#427781"
+      },
+      "inputs": {}
+    },
+    {
+      "id": "rough",
+      "type": "value",
+      "x": 20,
+      "y": 220,
+      "params": {
+        "value": 0.89
+      },
+      "inputs": {}
+    },
+    {
+      "id": "metal",
+      "type": "value",
+      "x": 20,
+      "y": 370,
+      "params": {
+        "value": 0
+      },
+      "inputs": {}
+    },
+    {
+      "id": "pattern",
+      "type": "noise",
+      "x": 20,
+      "y": 520,
+      "params": {
+        "scale": 24,
+        "seed": 5,
+        "detail": 4
+      },
+      "inputs": {}
+    },
+    {
+      "id": "ramp",
+      "type": "ramp",
+      "x": 330,
+      "y": 70,
+      "params": {
+        "a": "#161b20",
+        "b": "#3e4449"
+      },
+      "inputs": {
+        "factor": "pattern"
+      }
+    },
+    {
+      "id": "output",
+      "type": "output",
+      "x": 650,
+      "y": 70,
+      "params": {},
+      "inputs": {
+        "base": "ramp",
+        "roughness": "rough",
+        "metallic": "metal",
+        "height": "pattern"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "surface",
+      "type": "color",
+      "x": 20,
+      "y": 35,
+      "params": {
+        "color": "#9acbd9"
+      },
+      "inputs": {}
+    },
+    {
+      "id": "rough",
+      "type": "value",
+      "x": 20,
+      "y": 220,
+      "params": {
+        "value": 0.08
+      },
+      "inputs": {}
+    },
+    {
+      "id": "metal",
+      "type": "value",
+      "x": 20,
+      "y": 370,
+      "params": {
+        "value": 0
+      },
+      "inputs": {}
+    },
+    {
+      "id": "output",
+      "type": "output",
+      "x": 650,
+      "y": 70,
+      "params": {},
+      "inputs": {
+        "base": "surface",
+        "roughness": "rough",
+        "metallic": "metal"
+      }
+    }
+  ]
+}

@@ -20,6 +20,10 @@ Este projeto é distribuído sob a **[Licença MIT](LICENSE)**. É permitido uti
 
 Contribuições, forks e melhorias são bem-vindos. Ao redistribuir o projeto, preserve os avisos de autoria e licença exigidos pela MIT.
 
+## Pesquisa e experimentos de modelagem
+
+O [WMK Material Studio](experimentos/material-studio/README.md) reúne pesquisa comparativa de Blender e Unreal, exemplos JSON e script Python para Blender. O editor experimental integra a linha de desenvolvimento do Naval Warfare; o ZIP da Release 3.5 permanece histórico. A publicação integral dos pacotes locais 0.6.0 e Asset Factory 0.3.1 será identificada separadamente.
+
 ## Download e instalação no Windows
 
 **[⬇ Baixar WMK Naval Warfare v0.3.5.zip](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip)** · [Página da Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5)
