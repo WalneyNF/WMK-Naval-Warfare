@@ -35,15 +35,43 @@ Na página da Release, abra **Assets** e escolha o arquivo `WMK-Naval-Warfare-v0
 
 **Requisitos:** navegador com WebGL habilitado e Python 3. Node.js é opcional, apenas para executar `npm test`. Se aparecer uma versão antiga, verifique a porta e pressione Ctrl+F5. Não abra `index.html` diretamente pelo explorador: o jogo carrega módulos e arquivos JSON via HTTP.
 
-## Experimentos de modelagem e materiais — Asset Factory 0.3.1
+## 🧪 Experimentos — pesquisa e desenvolvimento gráfico
 
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
+A pasta [`experimentos/`](experimentos/) é o laboratório de pesquisa e desenvolvimento do **WMK Naval Warfare**. Seu objetivo é estudar, experimentar e validar novas técnicas para melhorar a qualidade visual dos modelos 3D do jogo, sem depender exclusivamente da modelagem manual e sem copiar assets de outros jogos.
 
-- [Pesquisa Blender e Unreal](experimentos/material-studio/README.md) · [Código do Asset Factory](experimentos/material-studio/asset-factory/README.md).
-- Com o servidor do jogo ligado, abra [Material Studio](experimentos/material-studio/asset-factory/materials/) ou [Comparador](experimentos/material-studio/asset-factory/viewer/). Use as abas Materiais / Editor de nós. Alternativamente, execute o BAT do laboratório (porta 8075).
-- Presets PBR, 14 tipos de nós, cinco exemplos JSON, 68 peças independentes, mapas PNG e GLB. A aplicação de materiais ainda é experimental e não altera automaticamente os modelos do jogo.
-- Os experimentos de materiais da branch `main` evoluem separadamente da distribuição da Release 0.6.0. Para acessar a revisão mais recente dos experimentos, consulte a pasta [experimentos](experimentos/).
-- [Release histórica 0.3.5 — baixar ZIP](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip).
+Os experimentos são desenvolvidos separadamente do jogo principal para comparar resultados, documentar os algoritmos, medir a complexidade das malhas e preparar tecnologias reutilizáveis antes de incorporá-las à frota naval e aérea.
+
+| Área de pesquisa | Objetivo |
+|---|---|
+| Modelagem 3D procedural | Construir cascos, fuselagens, asas, rotores e componentes por programação |
+| Geometria e otimização | Estudar superfícies curvas, normais, topologia, LOD e quantidade de triângulos |
+| Materiais PBR | Criar metal, vidro, pintura, borracha e outras superfícies com propriedades ajustáveis |
+| Texturas procedurais | Gerar mapas de cor, rugosidade, metalicidade, altura e normais por algoritmos matemáticos |
+| Editor de materiais por nós | Combinar operações, parâmetros e texturas em grafos reutilizáveis |
+| Materiais por peça | Aplicar materiais independentes à fuselagem, vidros, rodas, rotores e outros componentes |
+| Blender e Unreal Engine | Estudar as técnicas e os fluxos de trabalho desses editores para desenvolver ferramentas próprias |
+| IA e automação | Investigar a geração, inspeção e revisão de modelos e materiais por agentes especializados |
+| Exportação e integração | Preparar assets em GLB, PNG e JSON para futura utilização no jogo |
+
+### WMK AI Asset Factory / Material Studio
+
+O Asset Factory é o protótipo experimental de produção gráfica do projeto. A revisão local 0.3.1 inclui um comparador de modelos 3D, editor de materiais PBR, editor de nós em aba própria, seleção de peças individuais e exportação de texturas e modelos. O H-42 Horizonte é o primeiro modelo de referência para os testes comparativos.
+
+### Estudos e exemplos disponíveis no repositório
+
+- [Laboratório de materiais](experimentos/material-studio/README.md)
+- [Fundamentos matemáticos dos materiais e texturas](experimentos/material-studio/FUNDAMENTOS.md)
+- [Estudo do Shader Editor do Blender](experimentos/material-studio/BLENDER.md)
+- [Estudo do Material Editor da Unreal Engine](experimentos/material-studio/UNREAL.md)
+- [Exemplos de grafos de materiais em JSON](experimentos/material-studio/grafos/)
+- [Exemplos Python para Blender](experimentos/material-studio/blender/gerar_materiais.py)
+- [Arquitetura e planejamento](experimentos/material-studio/ARQUITETURA.md)
+- [Fontes oficiais da pesquisa](experimentos/material-studio/FONTES.md)
+
+**Estado atual:** a pesquisa e os exemplos estão publicados nesta pasta. O código completo do Asset Factory 0.3.1 ainda depende de sincronização. Os materiais experimentais não são aplicados automaticamente às embarcações da Release 0.6.0.
+
+O objetivo é elevar gradualmente a qualidade gráfica do WMK Naval Warfare, mantendo identidade visual própria, desempenho adequado e documentação que permita a outros desenvolvedores aprender, reproduzir e contribuir com os experimentos.
+
 
 ## Novidades
 
