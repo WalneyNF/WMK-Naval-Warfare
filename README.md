@@ -73,6 +73,10 @@ O Asset Factory é o protótipo experimental de produção gráfica do projeto. 
 O objetivo é elevar gradualmente a qualidade gráfica do WMK Naval Warfare, mantendo identidade visual própria, desempenho adequado e documentação que permita a outros desenvolvedores aprender, reproduzir e contribuir com os experimentos.
 
 
+### WMK Game Engine Lab 0.4.0 — Blender Bridge
+
+Nova frente de pesquisa: produção de modelos com Blender/Python, execução em JavaScript, editor de materiais por nós e laboratórios de física. Consulte o [planejamento do Game Engine Lab](experimentos/game-engine-lab/README.md) e o [roadmap técnico](experimentos/game-engine-lab/ROADMAP.md). O protótipo completo 0.4.0 foi preparado para testes locais; a sincronização da distribuição executável com o GitHub ainda não foi concluída. Não substitui a Release 0.6.0 do jogo.
+
 ## Novidades
 
 - Quatro cascos procedurais com perfis próprios e normais suavizadas, LOD por qualidade; submarino suavizado; asas volumétricas e detalhes materiais nas aeronaves.
