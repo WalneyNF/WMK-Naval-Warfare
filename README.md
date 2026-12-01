@@ -4,6 +4,22 @@
 
 Simulador naval 3D experimental para navegador, com cinco classes de navios, submarinos e aviação embarcada. Código aberto sob licença MIT.
 
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
+
+## Autor e créditos
+
+**Walney Moreira Klein** — idealizador e desenvolvedor do WMK Naval Warfare.
+
+- GitHub: [WalneyNF](https://github.com/WalneyNF)
+- E-mail: [walneyk@hotmail.com](mailto:walneyk@hotmail.com)
+- Copyright © 2026 Walney Moreira Klein.
+
+## Licença MIT — código aberto
+
+Este projeto é distribuído sob a **[Licença MIT](LICENSE)**. É permitido utilizar, estudar, copiar, modificar, publicar, distribuir e comercializar o software, inclusive em projetos comerciais, desde que o aviso de copyright e o texto da licença sejam preservados em todas as cópias ou partes substanciais do software. O software é fornecido sem garantias, conforme o arquivo LICENSE.
+
+Contribuições, forks e melhorias são bem-vindos. Ao redistribuir o projeto, preserve os avisos de autoria e licença exigidos pela MIT.
+
 ## Download e instalação no Windows
 
 **[⬇ Baixar WMK Naval Warfare v0.3.5.zip](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip)** · [Página da Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5)
