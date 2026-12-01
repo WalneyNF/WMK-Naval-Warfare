@@ -2,7 +2,7 @@
 export const isSubmarine = ship => ship.spec.id === 'leviathan';
 export function changeDepth(ship,key){
   if(!isSubmarine(ship))return false;
-  const delta = ['c','q'].includes(key) ? -10 : ['x','e'].includes(key) ? 10 : 0;
+  const delta = ['f','q'].includes(key) ? -10 : ['c','e'].includes(key) ? 10 : 0;
   if(!delta)return false;
   ship.depthTarget=Math.min(ship.spec.maxDepth??40,Math.max(0,ship.depthTarget+delta));
   return true;

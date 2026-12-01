@@ -1,8 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title WMK Naval Warfare - 0.3.5 - Servidor local
-set "PORT=8035"
+title WMK Naval Warfare - 0.6.0 - Servidor local
+set "PORT=8060"
 where py >nul 2>&1 && (py -3 --version >nul 2>&1 && goto py)
 where python >nul 2>&1 && (python --version >nul 2>&1 && goto python)
 echo Python 3 nao encontrado. Instale Python e habilite Add Python to PATH.

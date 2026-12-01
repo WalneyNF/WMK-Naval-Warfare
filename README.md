@@ -1,61 +1,138 @@
+# WMK Naval Warfare — 0.6.0 Naval Simulation World
+
 <p align="center"><img src="assets/branding/logo.svg" width="750" alt="WMK Naval Warfare"></p>
 
-# WMK Naval Warfare — Release 3.5 (v0.3.5)
+**Autor:** Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) · [WalneyNF](https://github.com/WalneyNF) · Copyright © 2026. **[Licença MIT](LICENSE)**: uso, modificação, distribuição e comercialização permitidos, preservando o aviso de copyright e o texto da licença. Software sem garantias.
 
-Simulador naval 3D experimental para navegador, com cinco classes de navios, submarinos e aviação embarcada. Código aberto sob licença MIT.
+## Executar 0.6.0 (pacote experimental)
+
+1. Extraia todo o ZIP em uma pasta nova, instale Python 3 se necessário e feche servidores antigos.
+2. Execute `INICIAR-SERVIDOR.bat`. Endereço: http://127.0.0.1:8060/.
+3. Confira 0.6.0 no cabeçalho. Abra ACADEMIA para os treinamentos e estúdios.
+4. F7: Camera Studio. F8: câmeras navais de observação. V: câmeras aéreas. Roda: zoom. F6: instrumentos. F2/F3: layout.
+5. Node.js é opcional para `npm test`.
+
+## Experimentos de modelagem e materiais — Asset Factory 0.3.1
 
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
 
-## Autor e créditos
+- [Pesquisa Blender e Unreal](experimentos/material-studio/README.md) · [Código do Asset Factory](experimentos/material-studio/asset-factory/README.md).
+- Com o servidor do jogo ligado, abra [Material Studio](experimentos/material-studio/asset-factory/materials/) ou [Comparador](experimentos/material-studio/asset-factory/viewer/). Use as abas Materiais / Editor de nós. Alternativamente, execute o BAT do laboratório (porta 8075).
+- Presets PBR, 14 tipos de nós, cinco exemplos JSON, 68 peças independentes, mapas PNG e GLB. A aplicação de materiais ainda é experimental e não altera automaticamente os modelos do jogo.
+- [Release histórica 3.5 — baixar ZIP](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip). Para 0.6.0 use o pacote consolidado ou a branch main após sincronização; não confunda com a Release 3.5.
 
-**Walney Moreira Klein** — idealizador e desenvolvedor do WMK Naval Warfare.
+## Novidades
 
-- GitHub: [WalneyNF](https://github.com/WalneyNF)
-- E-mail: [walneyk@hotmail.com](mailto:walneyk@hotmail.com)
-- Copyright © 2026 Walney Moreira Klein.
+- Quatro cascos procedurais com perfis próprios e normais suavizadas, LOD por qualidade; submarino suavizado; asas volumétricas e detalhes materiais nas aeronaves.
+- Escala visual no porto/voo, zoom, FOV, altura e suavização, presets JSON.
+- Cinco laboratórios adicionais: [estaleiro](labs/nextgen.html?lab=shipyard), [mundo](labs/nextgen.html?lab=world), [elevador 3D](labs/nextgen.html?lab=deck3d), [helicóptero individual](labs/nextgen.html?lab=heli), [submarino](labs/nextgen.html?lab=sub).
+- Espuma, iluminação e esteiras leves revisadas. 162 testes automatizados aprovados; HTTP validado. Chromium bloqueou a validação visual. Os novos laboratórios ainda são independentes do estado da partida.
 
-## Licença MIT — código aberto
+[Manual 0.6.0](docs/manual-0.6.0.html) · [Roadmap](roadmap.html) · [Arquitetura e referência](docs/NEXTGEN-ARQUITETURA.md) · [Testes](docs/TESTES-0.6.0.txt)
 
-Este projeto é distribuído sob a **[Licença MIT](LICENSE)**. É permitido utilizar, estudar, copiar, modificar, publicar, distribuir e comercializar o software, inclusive em projetos comerciais, desde que o aviso de copyright e o texto da licença sejam preservados em todas as cópias ou partes substanciais do software. O software é fornecido sem garantias, conforme o arquivo LICENSE.
+## Histórico preservado
 
-Contribuições, forks e melhorias são bem-vindos. Ao redistribuir o projeto, preserve os avisos de autoria e licença exigidos pela MIT.
+<p align="center"><img src="assets/branding/logo.svg" width="750" alt="WMK Naval Warfare"></p>
 
-## Pesquisa e experimentos de modelagem
+# WMK Naval Warfare 0.5.0 — Naval Academy & Studio
 
-O [WMK Material Studio](experimentos/material-studio/README.md) reúne pesquisa comparativa de Blender e Unreal, exemplos JSON e script Python para Blender. O editor experimental integra a linha de desenvolvimento do Naval Warfare; o ZIP da Release 3.5 permanece histórico. A publicação integral dos pacotes locais 0.6.0 e Asset Factory 0.3.1 será identificada separadamente.
+**Versão experimental integrada.** 9 modalidades de treinamento, 50 objetivos mensuráveis, 8 laboratórios complementares e academia conectada ao jogo. 150 testes automatizados aprovados; validação visual pendente.
 
-## Download e instalação no Windows
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
 
-**[⬇ Baixar WMK Naval Warfare v0.3.5.zip](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip)** · [Página da Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5)
+**Autor e desenvolvedor: Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) — [WalneyNF](https://github.com/WalneyNF). Copyright © 2026.**
 
-1. Baixe o ZIP acima (não é necessário baixar o código-fonte separadamente).
-2. Clique com o botão direito no ZIP, escolha **Extrair Tudo** e extraia para uma pasta nova.
-3. Caso não possua Python 3, instale-o em [python.org](https://www.python.org/downloads/windows/) e marque **Add Python to PATH** no instalador.
-4. Feche servidores de versões antigas. Na pasta extraída, execute **INICIAR-SERVIDOR.bat**.
-5. O navegador deverá abrir automaticamente em [http://127.0.0.1:8035/](http://127.0.0.1:8035/). Caso contrário, abra esse endereço manualmente.
-6. Confira a versão 0.3.5 no cabeçalho, selecione uma embarcação e inicie o treinamento. Mantenha a janela do servidor aberta durante o jogo; Ctrl+C encerra o servidor.
-7. Não execute o index.html diretamente pelo explorador, pois o projeto carrega módulos e arquivos JSON via HTTP.
+O projeto é open source sob [Licença MIT](LICENSE). Uso, estudo, modificação e distribuição comercial são permitidos, preservando aviso de copyright e texto da licença. Sem garantias.
 
-### Controles rápidos — Porta-aviões
+## Como executar a 0.5.0
+1. Extraia o pacote em pasta nova. Instale Python 3 se necessário, com PATH habilitado.
+2. Encerre servidores antigos. Execute `INICIAR-SERVIDOR.bat`.
+3. Acesse http://127.0.0.1:8050/ e clique **ACADEMIA**. O acesso direto é http://127.0.0.1:8050/academy.html.
+4. Escolha classe, objetivo, clima visual, horário, ondas, contatos e qualidade. Clique INICIAR EXERCÍCIO 3D. Em aviação, aguarde decolagem automática.
+5. Shift+F9 mostra/oculta objetivos; P pausa; F2 edita layout; F3 recupera painéis; F6 instrumentos. Volte à academia para ver progresso.
+6. Node.js opcional: `npm test` ou `TESTAR.bat`.
 
-| Tecla | Função |
-|---|---|
-| 1 / 2 / 3 / 4 | Caças / torpedeiros / bombardeiros / helicópteros |
-| Enter | Decolar grupo |
-| W / S | Aumentar / reduzir potência |
-| A / D, Q / E | Inclinação / guinada |
-| C / X | Subir / descer |
-| Espaço / clique esquerdo | Modo / equipamento arcade |
-| F | Retornar |
-| V / roda do mouse | Alternar câmera / zoom |
-| F6 | Mostrar ou ocultar instrumentos |
-| F2 / F3 | Editar layout / recuperar painéis |
+## Documentação
+- [Academia](academy.html) · [Manual 0.5.0](docs/manual-0.5.0.html) · [Roadmap](roadmap.html)
+- [Arquitetura e contratos JSON](docs/ACADEMIA-ARQUITETURA.md) · [Originalidade](docs/ORIGINALIDADE.md) · [Testes](docs/TESTES-0.5.0.txt)
+- [Presets de treinamento](data/exercises/) · [Estudo NAM Atlântico](docs/REFERENCIAS-NAM-0.3.9.html)
 
-Se o navegador mostrar uma versão antiga, confira o endereço e pressione Ctrl+F5. Para preservar layouts, exporte o JSON no menu PAINÉIS antes de trocar a porta. Node.js é opcional e necessário apenas para executar os testes (`npm test` ou `TESTAR.bat`).
+**Escopo:** elevador de logística 2D isolado; presets de clima visuais; física arcade compartilhada. Ainda não concluídos interiores 3D, controle individual completo, editor de regras livre, campanhas, todos os exercícios propostos e integração física do hangar. Sem multiplayer. O pacote local não é uma Release publicada no GitHub; a [Release 3.5](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5) é o download histórico anterior.
 
-**Status:** pré-release experimental; 112 testes automatizados aprovados, validação gráfica no Windows ainda pendente. [Manual](docs/manual-0.3.5.html) · [Roadmap](roadmap.html) · [Licença MIT](LICENSE).
+---
+## Histórico das versões anteriores
 
-## Histórico de desenvolvimento
+# WMK Naval Warfare — 0.3.9 | Convés e helicópteros
+
+**Autor:** Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) · [WalneyNF](https://github.com/WalneyNF) · [Licença MIT](LICENSE).
+
+- Dois helicópteros fictícios no Delta: H-12 Brisa (patins, rotor de três pás), H-42 Horizonte (rodas, rotor de quatro pás). Mesma lógica coletiva de voo; novos modelos e materiais.
+- Poseidon: duas marcas de pouso, bordas segmentadas, janelas, painéis laterais decorativos e veículo de apoio estático.
+- [Laboratório 3D de helicópteros](labs/helicopters.html) — modelos do jogo com órbita, zoom e rotação do rotor.
+- [Análise das 39 capturas](docs/REFERENCIAS-NAM-0.3.9.html) · [Manual](docs/manual-0.3.9.html) · [Testes](docs/TESTES-0.3.9.txt).
+- Abra `INICIAR-SERVIDOR.bat` em pasta nova e acesse http://127.0.0.1:8039/. Laboratório: http://127.0.0.1:8039/labs/helicopters.html.
+- Elevadores funcionais, hangar navegável, veículos e equipes dinâmicos permanecem planejados. Nenhuma captura ou marca de terceiros foi incorporada ao pacote.
+
+---
+
+# WMK Naval Warfare — 0.3.8 | Naval Operations
+
+![WMK Naval Warfare](assets/branding/logo.svg)
+
+**Licença [MIT](LICENSE) — Walney Moreira Klein — [WalneyNF](https://github.com/WalneyNF) — [walneyk@hotmail.com](mailto:walneyk@hotmail.com). Copyright © 2026.** Uso, modificação e distribuição permitidos nos termos da MIT; preserve o aviso e o texto da licença.
+
+**0.3.8 — desenvolvimento experimental:** melhorias procedurais das cinco classes e aeronaves, água, central do Poseidon com radar de camadas e atividades de gestão, lastro/trim do Leviathan e foguete arcade com estoque independente. 129 testes aprovados; visual e desempenho no Windows pendentes. O pacote local ainda não é uma Release do GitHub.
+
+## Executar no Windows
+Extraia o ZIP em pasta nova, instale Python 3 se necessário, encerre servidores anteriores e execute `INICIAR-SERVIDOR.bat`. Abra http://127.0.0.1:8038/. F1 ajuda; F2 edita painéis; F3 recupera visibilidade. Shift+F8 central Poseidon, Shift+F6 radar. Submarino C/F; 5 foguete arcade. Node.js opcional para `npm test`.
+
+A Release pública 3.5 permanece disponível: [Download oficial](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/tag/3.5).
+
+## Pesquisa e documentação
+- [Dossiê naval (HTML)](docs/PESQUISA-NAVAL-0.3.8.html)
+- [Registro de originalidade e decisões](docs/ORIGINALIDADE.md)
+- [Roadmap completo](roadmap.html)
+- [Manual 0.3.8](docs/manual-0.3.8.html)
+- [Testes](docs/TESTES-0.3.8.txt)
+
+Todos os equipamentos são ficcionais e não reproduzem procedimentos operacionais reais. Não se afirma equivalência gráfica a jogos comerciais nem originalidade jurídica comprovada.
+
+---
+
+<p align="center"><img src="assets/branding/logo.svg" width="750" alt="WMK Naval Warfare"></p>
+
+# WMK Naval Warfare — 0.3.7 experimental
+
+**Release publicada:** [Baixar 0.3.5 (ZIP)](https://github.com/WalneyNF/WMK-Naval-Warfare/releases/download/3.5/WMK-Naval-Warfare-v0.3.5.zip) · [Releases](https://github.com/WalneyNF/WMK-Naval-Warfare/releases).
+
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
+
+**Autor e desenvolvedor:** Walney Moreira Klein — [walneyk@hotmail.com](mailto:walneyk@hotmail.com) · [WalneyNF](https://github.com/WalneyNF). Copyright © 2026. [Licença MIT](LICENSE): uso, modificação e distribuição permitidos com preservação dos avisos de autoria e licença.
+
+## Instalação no Windows
+1. Baixe e extraia todo o ZIP em uma pasta nova.
+2. Instale [Python 3](https://www.python.org/downloads/windows/) se necessário, marcando Add Python to PATH.
+3. Encerre servidores anteriores; execute `INICIAR-SERVIDOR.bat` na pasta extraída.
+4. Na versão 0.3.7, abra http://127.0.0.1:8037/ se não abrir automaticamente. Na release 0.3.5, use a porta 8035.
+5. Mantenha o servidor aberto durante o jogo. Ctrl+C encerra. Node.js é necessário somente para `npm test`.
+6. Confira a versão no cabeçalho. Não abra index.html diretamente. Exporte/importe o layout para migrar entre portas.
+
+## Novidades 0.3.7
+
+- Submarino: C mergulha e F emerge em passos de 10 m; E/Q permanecem como atalhos alternativos. X não altera profundidade.
+- Aeronaves: C/X continuam subida/descida; F continua retorno.
+- Caças: animação cosmética de inclinação e recuperação com acompanhamento suave das câmeras externas. Sem alteração da física ou dos equipamentos virtuais.
+- 121 testes automatizados aprovados; validação gráfica pendente.
+- [Manual 0.3.7](docs/manual-0.3.7.html) · [Análise das referências](docs/REFERENCIAS-WOWS-0.3.7.md) · [Relatório](docs/TESTES-0.3.7.txt)
+
+## Novidades 0.3.6
+- Torpedos aéreos: fase visual de entrada na água separada do alcance arcade. O percurso na água começa após a entrada; a faixa verde possui o mesmo comprimento configurado no catálogo.
+- Alcances fictícios iniciais: Bravo 4 km, Atlantis 8 km e Orion 12 km. São escolhas de balanceamento, não especificações de equipamentos reais. 20 km pode ser configurado no catálogo, mas não foi atribuído a uma classe neste teste. O mapa atual tem aproximadamente 7,8 km de lado de área navegável; alcances maiores ultrapassam seus limites.
+- W/S conferido nos quatro grupos: segurando W a potência aumenta e segurando S diminui; ao soltar, a potência permanece na última posição. Aviões mantêm mínimo arcade de 25% da velocidade máxima; helicópteros podem parar. Só funciona sob controle manual em voo.
+- 115 testes automatizados aprovados; validação visual no Windows pendente.
+- [Manual 0.3.6](docs/manual-0.3.6.html) · [Roadmap](roadmap.html) · [Relatório](docs/TESTES-0.3.6.txt).
+
+## Histórico
 
 # Atualização 0.3.5 — Esquadrões exclusivos e câmeras
 

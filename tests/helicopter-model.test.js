@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {mesh,box,cylinder,subHull} from '../src/gl.js';
+import {heliVariants,heliVariant,helicopterMeshes} from '../src/helicopter-model.js';
+import {drawHelicopter} from '../src/helicopter-render.js';
+import {shipDetails} from '../src/model-details.js';
+import {fleet,createShip} from '../src/sim.js';
+import {createCarrier,allPlanes} from '../src/carrier.js';
+const build=v=>helicopterMeshes(v,mesh,box,cylinder,subHull);
+test('duas variantes com silhueta e trem distintos',()=>{assert.equal(heliVariant('Delta-1'),'light');assert.equal(heliVariant('Delta-2'),'heavy');assert.equal(heliVariants.light.skids,true);assert.equal(heliVariants.heavy.skids,false);assert.notDeepEqual(build('light').body.a,build('heavy').body.a);});
+test('malhas finitas e materiais separados',()=>{for(const v of Object.keys(heliVariants))for(const m of Object.values(build(v))){assert.ok(m.a.length>0);assert.equal(m.a.length%18,0);assert.ok(m.a.every(Number.isFinite));}});
+test('trem de pouso assenta no convés',()=>{for(const v of Object.keys(heliVariants)){const a=build(v).gear.a,y=a.filter((_,i)=>i%6===1);assert.ok(Math.abs(Math.min(...y)+1.5)<.05);}});
+test('rotor acompanha atitude e fica parado no convés',()=>{const calls=[],gl={draw:(...a)=>calls.push(a)},p={id:'Delta-2',state:'deck',x:4,y:15.5,z:6,yaw:0,bank:0,pitch:0};drawHelicopter(gl,p,2);assert.equal(calls.length,5);assert.equal(calls.at(-1)[0],'heli-heavy-rotor');assert.equal(calls.at(-1)[8],0);assert.ok(Math.abs(calls.at(-1)[1][1]-17.33)<1e-9);p.state='flight';drawHelicopter(gl,p,2);assert.equal(calls.at(-1)[8],24);});
+test('Poseidon tem duas marcas de pouso e modo baixo reduz peças',()=>{const s=fleet.find(s=>s.id==='poseidon'),a=shipDetails(s),low=shipDetails(s,.5);assert.equal(a.filter(p=>p[0]==='ring').length,2);assert.ok(low.length<a.length);});
+test('esquadrão Delta preserva duas aeronaves e estado de estacionamento',()=>{const ship=createShip(fleet.find(s=>s.id==='poseidon')),c=createCarrier(ship),a=allPlanes(c,ship).filter(p=>p.kind==='heli');assert.equal(a.length,2);assert.ok(a.every(p=>p.state==='deck'&&p.y===15.5));});

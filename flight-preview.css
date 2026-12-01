@@ -1,0 +1,48 @@
+.flight-pfd{margin-top:6px;border:1px solid #416675;background:#0b222f}
+.flight-heading{text-align:center;padding:4px;color:#a9f6d5;font:12px monospace}
+.flight-attitude{height:150px;position:relative;overflow:hidden;background:#357aa0}
+.flight-attitude-world{position:absolute;inset:-100%;transform-origin:center}
+.flight-skyground{position:absolute;inset:0;background:linear-gradient(#347b9d 50%,#70583f 50%)}
+.flight-skyground span{position:absolute;left:50%;transform:translateX(-50%);border-top:1px solid #e5f3ec;color:#e5f3ec;text-align:center;font:10px monospace}
+.flight-attitude-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#ffdf72;white-space:nowrap}
+.flight-tape{position:absolute;top:26%;background:#102a36d9;padding:5px;text-align:center;border:1px solid #85acae;color:#b1e9da;font:10px monospace}
+.flight-tape strong{display:block;font-size:17px;color:#fff}
+.flight-tape.left{left:3px}
+.flight-tape.right{right:3px}
+.flight-attitude-caption{position:absolute;bottom:0;left:0;right:0;text-align:center;color:#d3f5e6;background:#0c2737cc;font:11px monospace;padding:3px}
+.flight-gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:4px;margin-top:5px}
+.flight-gauge{background:#122e3b;border:1px solid #355563}
+.flight-gauge svg{display:block;width:100%;max-height:100px}
+.flight-footer{padding:4px;color:#b2d4df;font-size:10px}
+#airFlightValues>b,#airFlightValues>p,#airFlightValues>.flight-footer{grid-column:1/-1;margin:0}
+#airFlight .flight-pfd{margin:0}
+#airFlight .flight-attitude{height:85px}
+#airFlight .flight-gauges{grid-template-columns:repeat(3,minmax(0,1fr));margin:0;gap:3px}
+#airFlight .flight-gauge svg{max-height:58px}
+
+#airFlightValues .flight-summary{grid-area:summary;white-space:normal;font-size:11px;color:#c4e9e2}
+
+#airFlightValues .flight-pfd{grid-area:pfd;min-width:0;display:flex;flex-direction:column}
+
+#airFlightValues .flight-gauges{grid-area:gauges;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));align-content:stretch}
+
+#airFlightValues .flight-footer{grid-area:footer;font-size:10px;line-height:1.2;padding:0}
+
+#airFlightValues .flight-footer br{display:none}
+#airFlightValues .flight-footer br:after{content:' · '}
+
+#airFlight .flight-attitude{height:82px;flex:1;min-height:56px}
+#airFlight .flight-heading{font-size:10px;padding:2px}
+#airFlight .flight-gauge svg{max-height:60px;width:100%}
+#airFlight .flight-tape{padding:2px}
+#airFlight .flight-tape strong{font-size:14px}
+#airFlight.layout-sized .flight-gauge svg{max-height:100px}
+#airFlight .flight-gauge svg{max-height:45px}
+#airFlight .flight-gauge svg{max-height:47px}
+#airFlight .flight-attitude{min-height:52px;height:62px}
+#airFlightValues .flight-footer{font-size:9px}
+
+#airFlight .flight-gauges{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+#airFlight .flight-gauge svg{max-height:43px}
+#airFlight .flight-attitude{height:55px;min-height:55px}
+#airFlightValues .flight-footer{font-size:9px}

@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {createCarrier,stepCarrier,groupPlanes} from '../src/carrier.js';
+import {beginAirPresentation,stepAirPresentation,airPresentation,presentPlane} from '../src/air-presentation.js';
+import {cameraPose,airKey} from '../src/air-controls.js';
+const ship={x:0,z:0,yaw:0};
+const fighter=()=>{const g=createCarrier(ship).groups[0];g.state='flight';g.y=380;return g;};
+test('animação visual inclina os três caças e não altera a telemetria nem posição física',()=>{const g=fighter();const before=groupPlanes(g);const pitch=g.pitch,y=g.y;assert.ok(beginAirPresentation(g));stepAirPresentation(g,.8);const a=airPresentation(g);assert.ok(a.pitch<0&&a.offset<0);for(const p of before){const v=presentPlane(g,p);assert.ok(v.pitch<p.pitch&&v.y<p.y);assert.equal(v.x,p.x);assert.equal(v.z,p.z);}assert.deepEqual(groupPlanes(g),before);assert.equal(g.y,y);assert.equal(g.pitch,pitch);});
+test('recupera a atitude normal e cancela ao retornar',()=>{const g=fighter();beginAirPresentation(g);stepAirPresentation(g,2);assert.deepEqual(airPresentation(g),{pitch:0,offset:0});beginAirPresentation(g);g.state='return';stepAirPresentation(g,.1);assert.equal(g.presentationAge,undefined);});
+test('torpedeiros, bombardeiros e helicópteros não recebem a animação dos caças',()=>{const c=createCarrier(ship);for(const g of c.groups.slice(1)){g.state='flight';assert.equal(beginAirPresentation(g),false);assert.deepEqual(airPresentation(g),{pitch:0,offset:0});}});
+test('câmeras externas acompanham a animação sem alterar câmera frontal ou posição do grupo',()=>{const g=fighter();const before=cameraPose(g,0),front=cameraPose(g,1);beginAirPresentation(g);stepAirPresentation(g,.8);assert.ok(cameraPose(g,0).target[1]<before.target[1]);assert.deepEqual(cameraPose(g,1),front);});
+test('F no porta-aviões continua sendo retorno e C/X preservam controle de voo',()=>{const c=createCarrier(ship);const g=c.groups[0];g.state='flight';g.y=380;c.manual=true;stepCarrier(c,ship,.1,new Set(['c']));assert.ok(g.y>380);const h=g.y;stepCarrier(c,ship,.1,new Set(['x']));assert.ok(g.y<h);assert.ok(airKey(c,'f'));assert.equal(g.state,'return');});

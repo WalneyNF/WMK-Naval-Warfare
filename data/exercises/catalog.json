@@ -1,0 +1,419 @@
+[
+  {
+    "id": "cruiser",
+    "label": "Cruzador",
+    "ship": "atlantis",
+    "objectives": [
+      {
+        "id": "distance",
+        "label": "Navegar 300 m",
+        "metric": "distance",
+        "target": 300,
+        "unit": "m"
+      },
+      {
+        "id": "speed",
+        "label": "Atingir 10 nós",
+        "metric": "speed",
+        "target": 10,
+        "unit": "nós"
+      },
+      {
+        "id": "turn",
+        "label": "Acumular 45° de mudança de rumo",
+        "metric": "turn",
+        "target": 45,
+        "unit": "°"
+      },
+      {
+        "id": "stop",
+        "label": "Navegar e parar",
+        "metric": "stopped",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "battleship",
+    "label": "Encouraçado",
+    "ship": "atlas",
+    "objectives": [
+      {
+        "id": "distance",
+        "label": "Navegar 300 m",
+        "metric": "distance",
+        "target": 300,
+        "unit": "m"
+      },
+      {
+        "id": "speed",
+        "label": "Atingir 10 nós",
+        "metric": "speed",
+        "target": 10,
+        "unit": "nós"
+      },
+      {
+        "id": "turn",
+        "label": "Acumular 45° de mudança de rumo",
+        "metric": "turn",
+        "target": 45,
+        "unit": "°"
+      },
+      {
+        "id": "stop",
+        "label": "Navegar e parar",
+        "metric": "stopped",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "destroyer",
+    "label": "Contratorpedeiro",
+    "ship": "orion",
+    "objectives": [
+      {
+        "id": "distance",
+        "label": "Navegar 300 m",
+        "metric": "distance",
+        "target": 300,
+        "unit": "m"
+      },
+      {
+        "id": "speed",
+        "label": "Atingir 10 nós",
+        "metric": "speed",
+        "target": 10,
+        "unit": "nós"
+      },
+      {
+        "id": "turn",
+        "label": "Acumular 45° de mudança de rumo",
+        "metric": "turn",
+        "target": 45,
+        "unit": "°"
+      },
+      {
+        "id": "stop",
+        "label": "Navegar e parar",
+        "metric": "stopped",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "submarine",
+    "label": "Submarino",
+    "ship": "leviathan",
+    "objectives": [
+      {
+        "id": "distance",
+        "label": "Navegar 300 m",
+        "metric": "distance",
+        "target": 300,
+        "unit": "m"
+      },
+      {
+        "id": "speed",
+        "label": "Atingir 10 nós",
+        "metric": "speed",
+        "target": 10,
+        "unit": "nós"
+      },
+      {
+        "id": "turn",
+        "label": "Acumular 45° de mudança de rumo",
+        "metric": "turn",
+        "target": 45,
+        "unit": "°"
+      },
+      {
+        "id": "stop",
+        "label": "Navegar e parar",
+        "metric": "stopped",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "dive",
+        "label": "Mergulhar a 20 m",
+        "metric": "depth",
+        "target": 20,
+        "unit": "m"
+      },
+      {
+        "id": "surface",
+        "label": "Emergir após mergulho",
+        "metric": "surfaced",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "carrier",
+    "label": "Porta-aviões",
+    "ship": "poseidon",
+    "objectives": [
+      {
+        "id": "distance",
+        "label": "Navegar 300 m",
+        "metric": "distance",
+        "target": 300,
+        "unit": "m"
+      },
+      {
+        "id": "speed",
+        "label": "Atingir 10 nós",
+        "metric": "speed",
+        "target": 10,
+        "unit": "nós"
+      },
+      {
+        "id": "turn",
+        "label": "Acumular 45° de mudança de rumo",
+        "metric": "turn",
+        "target": 45,
+        "unit": "°"
+      },
+      {
+        "id": "stop",
+        "label": "Navegar e parar",
+        "metric": "stopped",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "launch",
+        "label": "Decolar uma formação",
+        "metric": "launched",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "return",
+        "label": "Recuperar uma formação",
+        "metric": "recovered",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "inspection",
+        "label": "Completar inspeção de oficina",
+        "metric": "inspections",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "support",
+        "label": "Completar atividade de apoio",
+        "metric": "support",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "fighters",
+    "label": "Caças",
+    "ship": "poseidon",
+    "group": 0,
+    "objectives": [
+      {
+        "id": "launch",
+        "label": "Decolar o grupo",
+        "metric": "launched",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "power",
+        "label": "Atingir 90% de potência em voo",
+        "metric": "power",
+        "target": 90,
+        "unit": "%"
+      },
+      {
+        "id": "bank",
+        "label": "Inclinar pelo menos 25°",
+        "metric": "bank",
+        "target": 25,
+        "unit": "°"
+      },
+      {
+        "id": "pitch",
+        "label": "Arfagem de 12°",
+        "metric": "pitch",
+        "target": 12,
+        "unit": "°"
+      },
+      {
+        "id": "height",
+        "label": "Subir 50 m além da altitude inicial",
+        "metric": "height",
+        "target": 50,
+        "unit": "m"
+      },
+      {
+        "id": "return",
+        "label": "Completar retorno e serviço",
+        "metric": "recovered",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "torpedo-aircraft",
+    "label": "Torpedeiros",
+    "ship": "poseidon",
+    "group": 1,
+    "objectives": [
+      {
+        "id": "launch",
+        "label": "Decolar o grupo",
+        "metric": "launched",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "power",
+        "label": "Atingir 90% de potência em voo",
+        "metric": "power",
+        "target": 90,
+        "unit": "%"
+      },
+      {
+        "id": "bank",
+        "label": "Inclinar pelo menos 25°",
+        "metric": "bank",
+        "target": 25,
+        "unit": "°"
+      },
+      {
+        "id": "pitch",
+        "label": "Arfagem de 12°",
+        "metric": "pitch",
+        "target": 12,
+        "unit": "°"
+      },
+      {
+        "id": "height",
+        "label": "Subir 50 m além da altitude inicial",
+        "metric": "height",
+        "target": 50,
+        "unit": "m"
+      },
+      {
+        "id": "return",
+        "label": "Completar retorno e serviço",
+        "metric": "recovered",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "bombers",
+    "label": "Bombardeiros",
+    "ship": "poseidon",
+    "group": 2,
+    "objectives": [
+      {
+        "id": "launch",
+        "label": "Decolar o grupo",
+        "metric": "launched",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "power",
+        "label": "Atingir 90% de potência em voo",
+        "metric": "power",
+        "target": 90,
+        "unit": "%"
+      },
+      {
+        "id": "bank",
+        "label": "Inclinar pelo menos 25°",
+        "metric": "bank",
+        "target": 25,
+        "unit": "°"
+      },
+      {
+        "id": "pitch",
+        "label": "Arfagem de 12°",
+        "metric": "pitch",
+        "target": 12,
+        "unit": "°"
+      },
+      {
+        "id": "height",
+        "label": "Subir 50 m além da altitude inicial",
+        "metric": "height",
+        "target": 50,
+        "unit": "m"
+      },
+      {
+        "id": "return",
+        "label": "Completar retorno e serviço",
+        "metric": "recovered",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "helicopter-flight",
+    "label": "Helicópteros",
+    "ship": "poseidon",
+    "group": 3,
+    "objectives": [
+      {
+        "id": "launch",
+        "label": "Decolar o grupo",
+        "metric": "launched",
+        "target": 1,
+        "unit": ""
+      },
+      {
+        "id": "power",
+        "label": "Atingir 90% de potência em voo",
+        "metric": "power",
+        "target": 90,
+        "unit": "%"
+      },
+      {
+        "id": "bank",
+        "label": "Inclinar pelo menos 25°",
+        "metric": "bank",
+        "target": 25,
+        "unit": "°"
+      },
+      {
+        "id": "pitch",
+        "label": "Arfagem de 12°",
+        "metric": "pitch",
+        "target": 12,
+        "unit": "°"
+      },
+      {
+        "id": "height",
+        "label": "Subir 50 m além da altitude inicial",
+        "metric": "height",
+        "target": 50,
+        "unit": "m"
+      },
+      {
+        "id": "return",
+        "label": "Completar retorno e serviço",
+        "metric": "recovered",
+        "target": 1,
+        "unit": ""
+      }
+    ]
+  }
+]

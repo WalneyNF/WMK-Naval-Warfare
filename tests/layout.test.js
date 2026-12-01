@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {panelDefs,clampPosition,parseLayout,setPanelHidden,setPanelPosition} from '../src/layout-state.js';
-test('os quatorze painéis possuem identificadores e atalhos únicos',()=>{assert.equal(panelDefs.length,14);assert.equal(new Set(panelDefs.map(x=>x[0])).size,14);assert.equal(new Set(panelDefs.map(x=>x[2])).size,14);});
+test('os dezesseis painéis possuem identificadores e atalhos únicos',()=>{assert.equal(panelDefs.length,16);assert.equal(new Set(panelDefs.map(x=>x[0])).size,16);assert.equal(new Set(panelDefs.map(x=>x[2])).size,16);});
 test('arraste limitado aos limites da janela',()=>{assert.deepEqual(clampPosition(-10,900,200,180,800,600),{x:0,y:420});assert.deepEqual(clampPosition(300,200,1000,1000,800,600),{x:0,y:0});});
 test('layout válido conserva posição e visibilidade',()=>{assert.deepEqual(parseLayout('{"mapbox":{"x":30,"y":70,"hidden":true}}'),{mapbox:{x:30,y:70,hidden:true}});});
 test('dados inválidos não corrompem estado',()=>{assert.deepEqual(parseLayout('erro'),{});assert.deepEqual(parseLayout('{"bogus":{"x":4,"y":3},"info":{"x":"5","y":2,"hidden":"true"}}'),{info:{hidden:false}});});

@@ -58,7 +58,7 @@
       "projectile": {
         "id": "virtual-torpedo",
         "damage": 2100,
-        "range": 3000
+        "range": 12000
       }
     },
     {
@@ -68,7 +68,7 @@
       "projectile": {
         "id": "virtual-torpedo",
         "damage": 2100,
-        "range": 3000
+        "range": 12000
       }
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "classId": "submarine",
+  "exercise": "all",
+  "weather": "clear",
+  "hour": 12,
+  "waves": 20,
+  "bots": 4,
+  "moving": false,
+  "metrics": true,
+  "quality": 0.55
+}

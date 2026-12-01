@@ -33,7 +33,8 @@
       "torpedo"
     ],
     "startAltitude": 480,
-    "role": "Torpedeiros"
+    "role": "Torpedeiros",
+    "torpedoRange": 4000
   },
   {
     "id": "Charlie",

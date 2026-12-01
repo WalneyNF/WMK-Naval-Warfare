@@ -1,11 +1,12 @@
+import {stepSignal} from './operations.js';
 // Sistemas exclusivamente arcade; nenhuma modelagem de sensores ou armamentos reais.
 import {segmentHull} from './navigation.js';
 export const isSub=s=>s.spec.id==='leviathan';
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-export function initSub(s){if(!isSub(s))return;s.sub={battery:100,air:100,tubes:Array.from({length:6},(_,i)=>({id:i+1,bank:i<4?'proa':'popa',cool:0,total:1})),sonar:'passivo',mark:null,markTime:0,pulse:0,pingCool:0,repairCool:0,bank:'proa',ammo:'direct',alarm:'',stage:0};}
+export function initSub(s){if(!isSub(s))return;s.sub={battery:100,air:100,depthRate:0,trim:0,ballast:0,bottom:65,signalStock:8,signalCool:0,signalAge:null,signalScore:0,tubes:Array.from({length:6},(_,i)=>({id:i+1,bank:i<4?'proa':'popa',cool:0,total:1})),sonar:'passivo',mark:null,markTime:0,pulse:0,pingCool:0,repairCool:0,bank:'proa',ammo:'direct',alarm:'',stage:0};}
 export function floorDepth(x,z){return 65+6*Math.sin(x*.003)*Math.cos(z*.002)+3*Math.sin(z*.007);}
 export function safeDepth(s){return Math.min(s.spec.maxDepth??40,Math.max(0,floorDepth(s.x,s.z)-9));}
-export function updateSub(s,dt){if(!s.sub)return;const a=s.sub;for(const t of a.tubes)t.cool=Math.max(0,t.cool-dt);for(const k of ['pingCool','pulse','repairCool','markTime'])a[k]=Math.max(0,a[k]-dt);if(!a.markTime||a.mark?.hp<=0)a.mark=null;
+export function updateSub(s,dt){if(!s.sub)return;const a=s.sub;stepSignal(a,dt);a.bottom=floorDepth(s.x,s.z);a.ballast=clamp(a.ballast+(s.depthTarget/(s.spec.maxDepth||40)*100-a.ballast)*Math.min(1,dt*.8),0,100);a.trim+=(clamp(-a.depthRate*.06,-.18,.18)-a.trim)*Math.min(1,dt*2);for(const t of a.tubes)t.cool=Math.max(0,t.cool-dt);for(const k of ['pingCool','pulse','repairCool','markTime'])a[k]=Math.max(0,a[k]-dt);if(!a.markTime||a.mark?.hp<=0)a.mark=null;
  if(s.depth>10){a.battery=clamp(a.battery-dt*(.15+.35*Math.abs(s.speed)/s.spec.speed),0,100);a.air=clamp(a.air-dt*.22,0,100);}else{a.battery=clamp(a.battery+dt*.9,0,100);a.air=clamp(a.air+dt*1.8,0,100);}
  const limit=safeDepth(s);a.alarm='';if(s.depthTarget>limit||s.depth>limit){s.depthTarget=Math.min(s.depthTarget,limit);s.depth=Math.min(s.depth,limit);a.alarm='LIMITE DO FUNDO';}if(a.battery<=0||a.air<=0){s.depthTarget=0;s.power=1;a.alarm='RETORNO À SUPERFÍCIE';}else if(a.battery<20||a.air<20)a.alarm='AUTONOMIA BAIXA';
  if(a.stage===0&&s.depth>=19)a.stage=1;if(a.stage===1&&a.pulse>0)a.stage=2;if(a.stage===2&&s.depth<1)a.stage=3;

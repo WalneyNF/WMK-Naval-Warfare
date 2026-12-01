@@ -5,7 +5,7 @@ export const panelDefs = [
  ['subDepth','Profundidade e autonomia','5'],['weapons','Equipamentos e recarga','6'],
  ['mapbox','Mapa / radar / sonar','7'],['contact','Contato de superfície','8'],
  ['subContacts','Contatos submarinos','9'],['controls','Legenda dos controles','0'],
- ['airGroups','Operações aéreas','F4'],['airFlight','Instrumentos de voo','F5'],['airRadar','Radar aéreo','F6'],['airExercise','Equipamentos aéreos','F7']
+ ['airGroups','Operações aéreas','F4'],['airFlight','Instrumentos de voo','F5'],['airRadar','Radar aéreo','F6'],['airExercise','Equipamentos aéreos','F7'],['carrierCommand','Central de operações','F8'],['academyPanel','Objetivos da academia','F9']
 ];
 export const storageKey='wmk-panel-layout-v1';
 export function clampPosition(x,y,w,h,vw,vh){
